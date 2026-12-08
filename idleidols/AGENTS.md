@@ -27,6 +27,7 @@ Canonical design: `GAME_DESIGN.md`. Read it before changing economy, glow stages
 
 - Idols live as JSON bibles under `data/` (or as documented in the GDD).
 - Prompts and batch helpers belong in `pipeline/` — not required at runtime.
+- Concept art for ChatGPT: follow `pipeline/CONCEPT_ART_PROMPTS.md` in order (Mika sheet → Glow 0/1/3/5 → UI frame). Drop keepers in `assets/concepts/`.
 - When generating art: lock signature features (hair, eyes, motif) across Glow Stages 0–5; QC at thumbnail size.
 
 ## Workflow
