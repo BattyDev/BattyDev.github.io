@@ -1,0 +1,42 @@
+{
+  "starterId": "mika_aoi",
+  "idols": [
+    {
+      "id": "mika_aoi",
+      "name": "Mika Aoi",
+      "archetype": "Soft",
+      "designAge": 22,
+      "tagline": "Bedroom streamer with a star pin and a soft tip jar.",
+      "glowTiers": [
+        {
+          "stage": 0,
+          "name": "Rookie",
+          "art": "assets/concepts/mika_glow_0.png",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 1,
+          "name": "Debut Cute",
+          "art": "assets/concepts/mika_glow_1.png",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 3,
+          "name": "Uwu Pro",
+          "art": "assets/concepts/mika_glow_3.png",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 5,
+          "name": "Eternal Bias",
+          "art": "assets/concepts/mika_glow_5.png",
+          "eyesShut": null,
+          "fx": null
+        }
+      ]
+    }
+  ]
+}

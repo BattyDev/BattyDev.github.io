@@ -18,10 +18,12 @@ Canonical design: `GAME_DESIGN.md`. Read it before changing economy, glow stages
 ## Tech rules
 
 - Vanilla HTML/CSS/JS. **No build step** unless the owner asks.
-- Portrait-first, max ~480px game column on desktop.
+- Playable MVP: `index.html` + `game.css` + `app.js` + `js/*` + `data/*`. Design hub: `design.html`.
+- Portrait-first, max ~480px game column on desktop. Sheet top: `--stage-sheet-start: 55.3%`.
 - Keep zoom/gesture locks (viewport `maximum-scale=1`, `touch-action`, prevent double-tap/pinch on the stage).
 - Bump `?v=` on CSS/JS when those files change.
-- Saves: versioned `localStorage` key; include `lastTick` for offline.
+- Saves: versioned `localStorage` key `idleIdols.save.v1`; include `lastTick` for offline.
+- When blink plates land, set `eyesShut` paths per glow tier in `data/idols.json` (stage puppet already supports them).
 
 ## AI pipeline
 
