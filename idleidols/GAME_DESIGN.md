@@ -349,16 +349,18 @@ Show before/after income, new starting Glow cosmetics, and a “Season 2” bann
 
 ### 11.1 Layout (portrait-first)
 
+Locked from approved concept mock `ui_stage_frame.png` (attempt 2): **upgrade sheet begins at 55.3%** of frame height. Attempt 1 (~64.4% sheet) is rejected — too little stage.
+
 ```
 ┌─────────────────────┐
 │ Coins | Fans | Menu │  top status (compact)
 │─────────────────────│
 │                     │
-│   IDOL STAGE ART    │  ~45–55% height, full bleed
+│   IDOL STAGE ART    │  upper ~55% full bleed
 │   (tap = hype)      │
 │                     │
-│  rate/sec · glow %  │
-│─────────────────────│
+│  rate/sec · glow %  │  sits just above sheet
+│─────────────────────│  ← sheet top ≈ 55.3%
 │ Primary CTA button  │  Hype / Claim / Breakthrough
 │ Upgrade list (sheet)│  large rows, 48px+ targets
 │─────────────────────│
@@ -366,7 +368,9 @@ Show before/after income, new starting Glow cosmetics, and a “Season 2” bann
 └─────────────────────┘
 ```
 
-Max content width ~480px centered on desktop so mobile layout stays honest.
+CSS target: `--stage-sheet-start: 55.3%` on the game column. Max content width ~480px centered on desktop so mobile layout stays honest.
+
+**Art QA note:** Glow ladder passed side-by-side at 160px/portrait. Closest pair is Glow 1→3 — exaggerate hearts/peace/sparkle vs debut frills when authoring Glow 2 or revising 3.
 
 ### 11.2 Lock down browser chrome / gestures
 

@@ -20,6 +20,20 @@
 
 **Glow ladder (B→C→D→E):** Approved as a set. Reads clearly at thumbnail scale: hoodie bedroom → debut stagewear → heart-uwu peace → aurora legendary.
 
+## Measured QA (accepted)
+
+| Check | Result | Design consequence |
+|---|---|---|
+| Side-by-side Glow review | **Passed** at **160px** per portrait | Thumbnail readability is good enough for roster thumbs + breakthrough recaps |
+| Closest stage jump | **Glow 1 → Glow 3** | Soft follow-up: when filling Glow 2 later, or on a Glow 3 redo, push silhouette / motif harder (peace + hearts already help; keep them louder than debut frills) |
+| Glow 1 ↔ Glow 5 pose | Shared hand-to-cheek | Optional Glow 5 pose variant later — not a blocker |
+| UI mockup F | **Passed on attempt 2** | Upgrade panel starts at **55.3%** down the frame (`y≈924 / 1672`) |
+| UI attempt 1 | **Rejected** — panel began ~64.4% down | Kept at `pipeline/rejected/ui_stage_frame_attempt_1.png` for proportion reference |
+
+**Shell constant:** `#sheet` / upgrade panel top edge ≈ **`55.3vh`** of the game column (hero stage occupies the upper ~55%). Implement in CSS from this mock, not from attempt 1.
+
+Generation note: assets were produced in **10** native image requests (9 keepers + 1 UI retry). Exact prompts/references live in `ART_MANIFEST.json`. Review gallery: `ART_REVIEW.html`.
+
 ---
 
 ## Canon notes (Mika A–E)
@@ -42,6 +56,7 @@
 
 ### F — UI stage frame — approved as layout bible
 - Upper hero + bottom sheet + fat HYPE / UPGRADE / coins matches GDD mobile shell.  
+- **Panel start: 55.3%** down the 9:16 frame (attempt 2). Attempt 1 (64.4%) is rejected and archived.  
 - Implement real UI in HTML/CSS; do not ship this PNG as the live HUD.  
 - Character in-frame is Mika-adjacent hoodie era — good for early-game mock only.
 
