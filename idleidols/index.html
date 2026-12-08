@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#120a18">
+  <meta name="description" content="Idle Idols — manage anime idols who glow up from rookies into uwu stage stars. Mobile idle game on battydev.com.">
+  <title>Idle Idols</title>
+  <link rel="stylesheet" href="game.css?v=2">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="stat" title="Coins">Coins <span data-coins>0</span></div>
+      <div class="stat" title="Fans">Fans <span data-fans>0</span></div>
+      <div class="stat" title="Hearts">Hearts <span data-hearts>0</span></div>
+      <a class="stat stat--link" href="design.html">Design</a>
+    </header>
+
+    <section id="stage" aria-label="Idol stage">
+      <div class="stage-glow" aria-hidden="true"></div>
+      <img class="stage-art stage-art--body" data-stage-body alt="Mika Aoi on stream" draggable="false">
+      <video class="stage-art stage-art--video" data-stage-video muted loop playsinline preload="metadata" hidden></video>
+      <img class="stage-art stage-art--eyes" data-stage-eyes alt="" hidden draggable="false">
+      <img class="stage-art stage-art--fx" data-stage-fx alt="" hidden draggable="false">
+      <div data-stage-float></div>
+      <div class="stage-meta">
+        <strong data-idol-name>Mika Aoi</strong>
+        <span data-glow-label>Glow 0 · Rookie</span>
+      </div>
+    </section>
+
+    <section class="sheet">
+      <div class="rate-row">
+        <span data-presence-label>Presence Lv 1</span>
+        <span><b data-rate>0/s</b> tips</span>
+      </div>
+
+      <div data-panel="home" class="panel">
+        <div class="actions-row">
+          <button type="button" class="big" data-hype>HYPE</button>
+          <button type="button" class="big" data-buy-glow>Glow up</button>
+        </div>
+        <div class="upgrade-list" data-scroll>
+          <button type="button" data-buy-ring>Buy Ring Light</button>
+          <button type="button" data-buy-presence>Train Presence</button>
+          <button type="button" data-buy-gift>Gift snacks</button>
+          <p class="merch-note" data-merch></p>
+        </div>
+      </div>
+
+      <div data-panel="roster" class="panel" hidden>
+        <div class="upgrade-list" data-roster data-scroll></div>
+      </div>
+
+      <div data-panel="shop" class="panel" hidden>
+        <p class="merch-note">Agency shop expands as Fans grow. Merch Desk is the first unlock.</p>
+        <p class="merch-note" data-merch></p>
+      </div>
+
+      <div data-panel="more" class="panel" hidden>
+        <p class="merch-note">Idle Idols MVP — tips, presence, hearts, glow breakthroughs, offline claim.</p>
+        <button type="button" data-reset>Reset save</button>
+        <p class="merch-note"><a href="design.html" style="color:var(--aqua)">Design hub &amp; GDD</a> · <a href="pipeline/ART_REVIEW.html" style="color:var(--aqua)">Art review</a> · <a href="rig-bakeoff/cursor-entry/" style="color:var(--aqua)">Rig bake-off</a></p>
+      </div>
+    </section>
+
+    <nav class="nav" aria-label="Main">
+      <button type="button" class="is-active" data-tab="home">Home</button>
+      <button type="button" data-tab="roster">Roster</button>
+      <button type="button" data-tab="shop">Shop</button>
+      <button type="button" data-tab="more">More</button>
+    </nav>
+
+    <div class="modal" data-claim hidden>
+      <div class="modal-card">
+        <h2 style="margin:0 0 8px;font-size:1.2rem">Stream recap</h2>
+        <p data-claim-body></p>
+        <button type="button" data-claim-close>Claim</button>
+      </div>
+    </div>
+
+    <div class="toast" data-toast hidden></div>
+  </div>
+
+  <script src="js/economy.js?v=1"></script>
+  <script src="js/state.js?v=2"></script>
+  <script src="js/loop.js?v=1"></script>
+  <script src="js/stage.js?v=2"></script>
+  <script src="js/ui.js?v=2"></script>
+  <script src="js/input.js?v=1"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

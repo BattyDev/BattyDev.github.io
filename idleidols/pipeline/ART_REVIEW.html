@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Idle Idols · Concept Art Review</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#12101b;color:#f6f1ff;--card:#211a31;--line:#49395e;--muted:#d2c6e1;--accent:#ebc9ff}
+    *{box-sizing:border-box}
+    body{margin:0}
+    main{width:min(100% - 2rem,76rem);margin:auto;padding:2.5rem 0 4rem}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(1.9rem,5vw,3.3rem);line-height:1.1}
+    h2{font-size:1.4rem}
+    h3{font-size:1rem;line-height:1.25}
+    header,.section-heading,.copy{display:grid;gap:.65rem}
+    header p,.section-heading p,.metadata,.notes{color:var(--muted)}
+    section{display:grid;gap:1rem;margin-top:2.4rem}
+    .grid,.glow-grid{display:grid;gap:.9rem;align-items:start}
+    .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))}
+    .glow-grid{grid-template-columns:repeat(4,minmax(160px,1fr));overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.65rem}
+    article{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:.8rem;overflow:hidden;scroll-snap-align:start}
+    .copy{padding:.8rem;overflow-wrap:anywhere}
+    .image-link{display:block}
+    .image-link img{display:block;width:100%;height:auto}
+    .image-link:focus-visible{outline-offset:-4px}
+    .image-link:hover img{filter:brightness(1.08)}
+    .stage img{aspect-ratio:3/4;object-fit:contain}
+    .support img{width:100%;height:clamp(16rem,38vw,29rem);object-fit:contain;background:#181323}
+    .status{width:fit-content;font-size:.81rem;font-weight:700;color:#17121e;background:var(--accent);border-radius:.35rem;padding:.18rem .45rem}
+    .status[data-status="rejected"],.status[data-status="blocked"]{background:#ffb9ba}
+    .metadata,.notes,details{font-size:.88rem;line-height:1.5}
+    details{border-top:1px solid var(--line);padding-top:.5rem}
+    summary{cursor:pointer;color:var(--accent);padding:.25rem 0}
+    dl{margin:.35rem 0 0;display:grid;gap:.25rem}
+    dl div{display:grid;grid-template-columns:1fr auto;gap:.45rem}
+    dt,dd{margin:0}
+    a{color:var(--accent)}
+    :focus-visible{outline:2px solid #f9dbff;outline-offset:3px}
+    @media(max-width:37rem){main{padding-top:1.6rem}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Idle Idols Concept Art Review</h1>
+    <p id="overview"></p>
+    <p>Select any image to open the original PNG at full resolution. <a href="ART_MANIFEST.json">Production manifest</a></p>
+  </header>
+  <section aria-labelledby="identity-title">
+    <h2 id="identity-title">Mika Aoi reference</h2>
+    <div id="identity"></div>
+  </section>
+  <section aria-labelledby="glow-title">
+    <div class="section-heading">
+      <h2 id="glow-title">Glow progression</h2>
+      <p id="progression"></p>
+      <p id="scroll-hint">On a narrow screen, scroll across the portraits to compare all four stages.</p>
+    </div>
+    <div class="glow-grid" id="glow" role="region" tabindex="0" aria-labelledby="glow-title" aria-describedby="scroll-hint"></div>
+  </section>
+  <section aria-labelledby="support-title">
+    <h2 id="support-title">Supporting concepts</h2>
+    <div class="grid" id="support"></div>
+  </section>
+  <noscript><p>Enable JavaScript to open the gallery, or view the <a href="ART_MANIFEST.json">production manifest</a>.</p></noscript>
+</main>
+<script type="application/json" id="review-data">{"glowProgressionReview":{"status":"passed","previewWidthPixels":160,"notes":["Reviewed all four portraits side by side at 160 px each. Glow 0 to 1 reads through the shift from bedroom hoodie to stagewear and studio lighting. Glow 1 to 3 is the closest pair, with brighter sparkle, pink heart trim and a peace sign. Glow 5 reads through cooler aurora light, broad prismatic ribbons and a sleeker silhouette. Mika’s face, bob and pin remain consistent. Glow 1 and 5 share a hand-to-cheek pose."]},"assets":[{"assetId":"A","title":"Mika Aoi reference sheet","filename":"mika_ref_sheet.png","requestedAspectRatio":"16:9","actualImageDimensions":{"width":1672,"height":941},"generationAttempts":[{"attempt":1,"status":"approved","outputPath":"../assets/concepts/mika_ref_sheet.png"}],"qualityScores":{"identity":9.5,"facialStructure":9.5,"hair":10,"eyes":9.5,"hairpin":9,"adultAppearance":8.5,"anatomyAndArtifacts":8.5,"costume":9,"style":9.5,"compositionAndAspectRatio":10,"mobileReadability":8.5,"publicSuitability":10},"reviewNotes":["All requested views and expressions, stable jaw, eyes and bob, and star on Mika’s left. Pin is slightly prominent in close-ups and small full-body fingers are soft. The hoodie’s long hem partly hides shorts. Reads adult and public-safe."],"status":"approved","candidatePath":"../assets/concepts/mika_ref_sheet.png"},{"assetId":"B","title":"Glow 0 · Rookie","filename":"mika_glow_0.png","requestedAspectRatio":"3:4","actualImageDimensions":{"width":1086,"height":1448},"generationAttempts":[{"attempt":1,"status":"approved","outputPath":"../assets/concepts/mika_glow_0.png"}],"qualityScores":{"identity":9.5,"facialStructure":9.5,"hair":9.5,"eyes":9.5,"hairpin":9.5,"adultAppearance":8.5,"anatomyAndArtifacts":9.5,"costume":10,"style":9.5,"compositionAndAspectRatio":8.5,"mobileReadability":9.5,"publicSuitability":10},"reviewNotes":["Strong reference match and immediately readable rookie bedroom stream. Desk edge gives limited caption space and hair sits close to top boundary."],"status":"approved","candidatePath":"../assets/concepts/mika_glow_0.png"},{"assetId":"C","title":"Glow 1 · Debut Cute","filename":"mika_glow_1.png","requestedAspectRatio":"3:4","actualImageDimensions":{"width":1086,"height":1448},"generationAttempts":[{"attempt":1,"status":"approved","outputPath":"../assets/concepts/mika_glow_1.png"}],"qualityScores":{"identity":9.5,"facialStructure":9.5,"hair":9.5,"eyes":9.5,"hairpin":9.5,"adultAppearance":9,"anatomyAndArtifacts":9,"costume":9.5,"style":9.5,"compositionAndAspectRatio":9,"mobileReadability":9,"publicSuitability":10},"reviewNotes":["Sailor collar, stage frills and gentle smile read clearly. Hair grazes the top, while the face stays sharp and recognizable. Costume hue and detail sit close to Glow 3."],"status":"approved","candidatePath":"../assets/concepts/mika_glow_1.png"},{"assetId":"D","title":"Glow 3 · Uwu Pro","filename":"mika_glow_3.png","requestedAspectRatio":"3:4","actualImageDimensions":{"width":1086,"height":1448},"generationAttempts":[{"attempt":1,"status":"approved","outputPath":"../assets/concepts/mika_glow_3.png"}],"qualityScores":{"identity":9.5,"facialStructure":9.5,"hair":9.5,"eyes":10,"hairpin":9.5,"adultAppearance":9,"anatomyAndArtifacts":9,"costume":9.5,"style":9.5,"compositionAndAspectRatio":9,"mobileReadability":9.5,"publicSuitability":9.5},"reviewNotes":["Clear midgame escalation, stable identity, credible peace-sign hand and heart catchlights. Topmost hair grazes the frame. The detailed trim remains legible at a glance."],"status":"approved","candidatePath":"../assets/concepts/mika_glow_3.png"},{"assetId":"E","title":"Glow 5 · Eternal Bias","filename":"mika_glow_5.png","requestedAspectRatio":"3:4","actualImageDimensions":{"width":1086,"height":1448},"generationAttempts":[{"attempt":1,"status":"approved","outputPath":"../assets/concepts/mika_glow_5.png"}],"qualityScores":{"identity":9.5,"facialStructure":9.5,"hair":9.5,"eyes":9.5,"hairpin":9.5,"adultAppearance":9,"anatomyAndArtifacts":9,"costume":9.5,"style":9.5,"compositionAndAspectRatio":9,"mobileReadability":9,"publicSuitability":9.5},"reviewNotes":["Aurora stage, prismatic ribbons and couture silhouette clearly distinguish Stage 5 from Stage 3. Upper hair grazes the frame. Some bright ribbon edges overlap costume folds."],"status":"approved","candidatePath":"../assets/concepts/mika_glow_5.png"},{"assetId":"F","title":"Mobile stage UI","filename":"ui_stage_frame.png","requestedAspectRatio":"9:16","actualImageDimensions":{"width":941,"height":1672},"generationAttempts":[{"attempt":1,"status":"rejected","outputPath":"rejected/ui_stage_frame_attempt_1.png"},{"attempt":2,"status":"approved_layout","outputPath":"../assets/concepts/ui_stage_frame.png"}],"qualityScores":{"identity":9.5,"facialStructure":9.5,"hair":9.5,"eyes":9.5,"hairpin":9.5,"adultAppearance":9,"anatomyAndArtifacts":9,"costume":9.5,"style":9.5,"compositionAndAspectRatio":10,"mobileReadability":9.5,"publicSuitability":10},"reviewNotes":["Crisp 9:16 layout. The upgrade panel starts around y=924 of 1672 (55.3%), with a dark empty center, large action labels and legible coin counter. The microphone and ring light crop at the edge."],"status":"approved_layout","candidatePath":"../assets/concepts/ui_stage_frame.png"},{"assetId":"G","title":"Archetype lineup","filename":"archetypes_lineup.png","requestedAspectRatio":"16:9","actualImageDimensions":{"width":1672,"height":941},"generationAttempts":[{"attempt":1,"status":"approved_direction","outputPath":"../assets/concepts/archetypes_lineup.png"}],"qualityScores":{"identity":null,"facialStructure":9,"hair":9.5,"eyes":null,"hairpin":null,"adultAppearance":9,"anatomyAndArtifacts":8.5,"costume":9.5,"style":9.5,"compositionAndAspectRatio":9.5,"mobileReadability":9.5,"publicSuitability":9},"reviewNotes":["Silhouettes, colors, poses and labels differentiate Soft, Bright and Cool quickly. The mid-thigh crop captures each costume concept. Bright’s raised thumb knuckle is slightly simplified."],"status":"approved_direction","candidatePath":"../assets/concepts/archetypes_lineup.png"},{"assetId":"H","title":"Tips and hearts","filename":"juice_tips.png","requestedAspectRatio":"1:1","actualImageDimensions":{"width":1254,"height":1254},"generationAttempts":[{"attempt":1,"status":"approved_mood","outputPath":"../assets/concepts/juice_tips.png"}],"qualityScores":{"identity":null,"facialStructure":9,"hair":9.5,"eyes":null,"hairpin":null,"adultAppearance":9,"anatomyAndArtifacts":9,"costume":8.5,"style":9.5,"compositionAndAspectRatio":9.5,"mobileReadability":9.5,"publicSuitability":9},"reviewNotes":["Square composition with legible tips and hearts around the hand-heart pose and clean blurred emotes. Costume neckline is lower than the Glow ladder. The effects remain the focus."],"status":"approved_mood","candidatePath":"../assets/concepts/juice_tips.png"},{"assetId":"I","title":"World Tour","filename":"world_tour.png","requestedAspectRatio":"16:9","actualImageDimensions":{"width":1672,"height":941},"generationAttempts":[{"attempt":1,"status":"approved_mood","outputPath":"../assets/concepts/world_tour.png"}],"qualityScores":{"identity":null,"facialStructure":9,"hair":null,"eyes":null,"hairpin":null,"adultAppearance":9,"anatomyAndArtifacts":9,"costume":9.5,"style":9.5,"compositionAndAspectRatio":9.5,"mobileReadability":9,"publicSuitability":9.5},"reviewNotes":["Clear 16:9 airport and concert montage with distinct luggage, plane, stadium and route-globe cues. The foreground hand is plausible in perspective and a fingertip grazes the bottom frame."],"status":"approved_mood","candidatePath":"../assets/concepts/world_tour.png"}]}</script>
+<script>
+  const data = JSON.parse(document.getElementById("review-data").textContent);
+  const scoreNames = {
+    identity: "Character identity", facialStructure: "Facial structure", hair: "Hair color and style",
+    eyes: "Eye color", hairpin: "Hairpin placement", adultAppearance: "Adult appearance",
+    anatomyAndArtifacts: "Anatomy and artifacts", costume: "Costume accuracy", style: "Art style",
+    compositionAndAspectRatio: "Composition and aspect ratio", mobileReadability: "Mobile readability",
+    publicSuitability: "Public website suitability"
+  };
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  const assets = data.assets || [];
+  const candidateCount = assets.filter(asset => asset.status === "candidate").length;
+  const approvedCount = assets.filter(asset => asset.status === "approved").length;
+  document.getElementById("overview").textContent =
+    `${assets.length} assets · ${candidateCount} awaiting approval · ${approvedCount} approved`;
+  document.getElementById("progression").textContent =
+    data.glowProgressionReview?.notes.join(" ") || "Side-by-side review pending.";
+
+  for (const asset of assets) {
+    const isStage = "BCDE".includes(asset.assetId);
+    const group = asset.assetId === "A" ? "identity" : isStage ? "glow" : "support";
+    const card = element("article", "", isStage ? "stage" : group);
+
+    if (asset.candidatePath) {
+      const link = element("a", "", "image-link");
+      link.href = asset.candidatePath;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.setAttribute("aria-label", `Open ${asset.title} at full resolution in a new tab`);
+      const image = element("img");
+      image.src = asset.candidatePath;
+      image.alt = asset.title;
+      image.loading = asset.assetId === "A" ? "eager" : "lazy";
+      if (asset.actualImageDimensions) {
+        image.width = asset.actualImageDimensions.width;
+        image.height = asset.actualImageDimensions.height;
+      }
+      link.append(image);
+      card.append(link);
+    }
+
+    const copy = element("div", "", "copy");
+    const status = element("p", asset.status[0].toUpperCase() + asset.status.slice(1), "status");
+    status.dataset.status = asset.status;
+    const size = asset.actualImageDimensions;
+    const attempts = asset.generationAttempts.length;
+    copy.append(element("h3", asset.title), status, element("p",
+      `${attempts} ${attempts === 1 ? "attempt" : "attempts"} · ${asset.requestedAspectRatio}${size ? ` · ${size.width} × ${size.height} px` : ""}`,
+      "metadata"));
+    if (asset.status === "candidate") {
+      copy.append(element("p", "Independent QA passed · owner review pending", "metadata"));
+    }
+    for (const note of asset.reviewNotes) copy.append(element("p", note, "notes"));
+
+    if (asset.qualityScores) {
+      const details = element("details");
+      details.append(element("summary", "Quality scores"));
+      const scores = element("dl");
+      for (const [key, label] of Object.entries(scoreNames)) {
+        const row = element("div");
+        const value = asset.qualityScores[key];
+        row.append(element("dt", label), element("dd", value == null ? "N/A" : `${value}/10`));
+        scores.append(row);
+      }
+      details.append(scores);
+      copy.append(details);
+    }
+
+    if (attempts > 1) {
+      const history = element("details");
+      history.append(element("summary", "Generation history"));
+      for (const attempt of asset.generationAttempts) {
+        const row = element("p", `Attempt ${attempt.attempt} · ${attempt.status} `, "metadata");
+        if (attempt.status === "rejected" && attempt.outputPath) {
+          const link = element("a", "Open image");
+          link.href = attempt.outputPath;
+          link.target = "_blank";
+          link.rel = "noopener";
+          row.append(link);
+        }
+        history.append(row);
+      }
+      copy.append(history);
+    }
+
+    card.append(copy);
+    document.getElementById(group).append(card);
+  }
+</script>
+</body>
+</html>

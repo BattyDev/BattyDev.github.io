@@ -1,0 +1,93 @@
+{
+  "starterId": "mika_aoi",
+  "idols": [
+    {
+      "id": "mika_aoi",
+      "name": "Mika Aoi",
+      "archetype": "Soft",
+      "designAge": 22,
+      "tagline": "Bedroom streamer with a star pin and a soft tip jar.",
+      "rating": "PG",
+      "glowTiers": [
+        {
+          "stage": 0,
+          "name": "Rookie",
+          "art": "assets/concepts/mika_glow_0.png",
+          "idleVideo": "assets/concepts/mika-glow0-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 1,
+          "name": "Debut Cute",
+          "art": "assets/concepts/mika_glow_1.png",
+          "idleVideo": "assets/concepts/mika-glow1-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 3,
+          "name": "Uwu Pro",
+          "art": "assets/concepts/mika_glow_3.png",
+          "idleVideo": "assets/concepts/mika-glow3-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 5,
+          "name": "Eternal Bias",
+          "art": "assets/concepts/mika_glow_5.png",
+          "idleVideo": "assets/concepts/mika-glow5-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        }
+      ]
+    },
+    {
+      "id": "sera_night",
+      "name": "Sera Night",
+      "archetype": "Cool",
+      "designAge": 23,
+      "tagline": "Black-and-silver stage heat. Tips hit different when she smirks.",
+      "rating": "R",
+      "unlock": {
+        "type": "mikaGlowAtLeast",
+        "stage": 1
+      },
+      "glowTiers": [
+        {
+          "stage": 0,
+          "name": "Rookie",
+          "art": "assets/concepts/sera_glow_0.jpg",
+          "idleVideo": "assets/concepts/sera-glow0-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 1,
+          "name": "Debut Cool",
+          "art": "assets/concepts/sera_glow_1.jpg",
+          "idleVideo": "assets/concepts/sera-glow1-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 3,
+          "name": "Midnight Pro",
+          "art": "assets/concepts/sera_glow_3.jpg",
+          "idleVideo": "assets/concepts/sera-glow3-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        },
+        {
+          "stage": 5,
+          "name": "Eternal Bias",
+          "art": "assets/concepts/sera_glow_5.jpg",
+          "idleVideo": "assets/concepts/sera-glow5-idle.mp4",
+          "eyesShut": null,
+          "fx": null
+        }
+      ]
+    }
+  ]
+}
