@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#120a18">
   <meta name="description" content="Idle Idols — manage anime idols who glow up from rookies into uwu stage stars. Mobile idle game on battydev.com.">
   <title>Idle Idols</title>
-  <link rel="stylesheet" href="game.css?v=1">
+  <link rel="stylesheet" href="game.css?v=2">
 </head>
 <body>
   <div id="app">
@@ -20,6 +20,7 @@
     <section id="stage" aria-label="Idol stage">
       <div class="stage-glow" aria-hidden="true"></div>
       <img class="stage-art stage-art--body" data-stage-body alt="Mika Aoi on stream" draggable="false">
+      <video class="stage-art stage-art--video" data-stage-video muted loop playsinline preload="metadata" hidden></video>
       <img class="stage-art stage-art--eyes" data-stage-eyes alt="" hidden draggable="false">
       <img class="stage-art stage-art--fx" data-stage-fx alt="" hidden draggable="false">
       <div data-stage-float></div>
@@ -85,9 +86,9 @@
   <script src="js/economy.js?v=1"></script>
   <script src="js/state.js?v=1"></script>
   <script src="js/loop.js?v=1"></script>
-  <script src="js/stage.js?v=1"></script>
+  <script src="js/stage.js?v=2"></script>
   <script src="js/ui.js?v=1"></script>
   <script src="js/input.js?v=1"></script>
-  <script src="app.js?v=1"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

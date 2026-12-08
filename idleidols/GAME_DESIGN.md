@@ -581,54 +581,28 @@ If the character is static for more than ~2 seconds with zero micro-motion, the 
 
 ### 16.2 Tech ladder (Pages + AI art friendly)
 
-Do **not** start with Live2D/Spine. Those are best-in-class for idol home screens but fight a solo vanilla/AI pipeline (rigging cost, runtime weight, licensing). Climb only if the watch-loop still feels thin after Layered + clips.
+**Current interim (preferred):** cheap **Grok image-to-video idle loops** from approved stills (480p, ~5s, muted `loop playsinline`). Looks like the real idol; paper-doll SVG rigs are bake-off R&D only (`rig-bakeoff/`), not the production watch surface.
 
-#### Tier 0 — MVP “alive portrait” (ship this)
+Do **not** block on Live2D/Spine. Climb only if loops stop being good enough.
 
-Stack a few PNG/WebP layers in a `#stage` and animate with CSS/JS:
+#### Tier 0 — Still + CSS (fallback)
 
-```text
-stage/
-  back_glow.webp      # soft radial, slow opacity pulse
-  body.webp           # torso + outfit (per Glow Stage)
-  face_base.webp      # head without eyes (or full face)
-  eyes_open.webp
-  eyes_shut.webp      # blink swap every 3–6s
-  brow_blush.webp     # optional emotion tint
-  front_fx.webp       # sparkles / hearts fringe (higher Glow)
-```
+Still portrait with optional blink plates if video fails / reduced-motion.
 
-Behaviors:
+#### Tier 1 — Grok placeholder loops (default now)
 
-- **Breathe:** `transform: translateY + scale` ~2.5–4s ease-in-out on the whole puppet (amplitude tiny: 2–4px / 1.01 scale).  
-- **Blink:** swap eyes layer 80–120ms closed, random interval.  
-- **Idle sway:** very slight rotate ±0.6°.  
-- **Parallax (optional):** pointer/tilt shifts front_fx opposite body by a few px.  
-- **Hype:** short squash-stretch + expression layer (`eyes_sparkle`, `mouth_open`) for 300–500ms, then return to idle.  
-- **Reduced motion:** freeze puppet; keep particle bursts minimal or off.
+Per Glow still → short idle MP4 in `assets/concepts/` (or later `assets/idols/{id}/`). Wire via `idleVideo` in `data/idols.json`. Recipe:
 
-Performance: only the **featured** idol is layered/animated. Roster thumbs stay static.
+1. Lock still (approved Glow art)  
+2. Generate 480p / 4–6s / subtle breathe+blink only  
+3. Drop file, set `idleVideo`, still remains `art` poster/fallback  
+4. Re-gen only when still changes  
 
-#### Tier 1 — Expression kit + equip pops
+Keep files small for Pages. Hi-res loops are optional marketing, not runtime defaults.
 
-Per idol Glow Stage, small expression pack:
+#### Tier 2 — Juice on top of loops
 
-- `neutral`, `happy`, `shy_uwu`, `hype`, `touched` (Hearts gift)
-
-Triggered by game events (upgrade bought, near Glow fill, offline claim). Still image swaps or 2-frame mouths — not full lip sync.
-
-Outfit buys play a **wardrobe flash**: brief white dissolve, new body layer, tiny confetti.
-
-#### Tier 2 — Short loop clips (AI-assisted)
-
-For Glow Stages that deserve “she’s really live”:
-
-- 2–4s seamless **WebM/VP9** (with alpha if feasible) or sprite sheet of idle motion (hair drift, blink baked, light sway).  
-- Generate via ChatGPT/video tools or AnimateDiff-style pipelines from the locked still; QC for face stability.  
-- Use as `<video muted loop playsinline>` behind or instead of layered still when `prefers-reduced-motion` is off and battery/network OK.  
-- Fallback: Tier 0 layers.
-
-File budget target: ≤ ~800KB–1.5MB per featured idle loop; one active loop at a time.
+Hype squash, floating hearts, wardrobe flash, offline claim recap. Expression still swaps optional. Paper-doll / layered blink plates stay optional R&D — not required while Grok loops look good.
 
 #### Tier 3 — Live2D / Spine (optional endgame)
 

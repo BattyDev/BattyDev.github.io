@@ -31,7 +31,7 @@ Canonical design: `GAME_DESIGN.md`. Read it before changing economy, glow stages
 - Prompts and batch helpers belong in `pipeline/` — not required at runtime.
 - Concept art for ChatGPT: follow `pipeline/CONCEPT_ART_PROMPTS.md` in order (Mika sheet → Glow 0/1/3/5 → UI frame → blink/FX plates). Drop keepers in `assets/concepts/`.
 - When generating art: lock signature features (hair, eyes, motif) across Glow Stages 0–5; QC at thumbnail size.
-- Animation: implement Tier 0 layered puppet (`stage.js` — breathe/blink/hype) before idle WebM or Live2D. Prefer character motion over extra HUD juice when budgets conflict. See GDD §16.
+- Animation interim: cheap Grok **480p idle MP4 loops** from approved stills (`idleVideo` in `data/idols.json`). Still `art` is poster/fallback. Paper-doll under `rig-bakeoff/` is R&D only. Prefer character motion over HUD juice. See GDD §16.
 
 ## Workflow
 

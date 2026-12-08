@@ -97,6 +97,18 @@ body {
   object-position: center top;
   transform-origin: 50% 70%;
 }
+#stage .stage-art--video {
+  z-index: 1;
+  background: #120a18;
+}
+#stage.has-video .stage-art--body {
+  animation: none;
+  opacity: 0;
+}
+#stage.has-video .stage-art--video[hidden] ~ .stage-art--body,
+#stage:not(.has-video) .stage-art--body {
+  opacity: 1;
+}
 #stage .stage-art--eyes,
 #stage .stage-art--fx {
   pointer-events: none;
