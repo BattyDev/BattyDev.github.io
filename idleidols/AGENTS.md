@@ -1,0 +1,35 @@
+# AGENTS.md — Idle Idols (`/idleidols/`)
+
+Nearest-wins rules for this section of battydev.com. Root `AGENTS.md` still applies (static Pages, branch + PR, no secrets, public repo).
+
+## What this is
+
+Mobile-first **idle idol-agency** game. Players manage anime-style adult idol girls who glow up from plain rookies into ultra-cute stage idols; fan devotion becomes Coins.
+
+Canonical design: `GAME_DESIGN.md`. Read it before changing economy, glow stages, or content rating.
+
+## Hard content rules
+
+- All idols are adult characters (**design age 20+**). Never school-as-setting, never childlike body coding.
+- Public site art/copy stays **glamorous / cute / uwu** — not explicit NSFW.
+- No real-person likenesses.
+- Player fantasy is **manager-producer**, not ownership-creep. Prefer “debut / coach / fans / comeback” language.
+
+## Tech rules
+
+- Vanilla HTML/CSS/JS. **No build step** unless the owner asks.
+- Portrait-first, max ~480px game column on desktop.
+- Keep zoom/gesture locks (viewport `maximum-scale=1`, `touch-action`, prevent double-tap/pinch on the stage).
+- Bump `?v=` on CSS/JS when those files change.
+- Saves: versioned `localStorage` key; include `lastTick` for offline.
+
+## AI pipeline
+
+- Idols live as JSON bibles under `data/` (or as documented in the GDD).
+- Prompts and batch helpers belong in `pipeline/` — not required at runtime.
+- When generating art: lock signature features (hair, eyes, motif) across Glow Stages 0–5; QC at thumbnail size.
+
+## Workflow
+
+- Work on a branch; open a PR. Never push straight to `main`.
+- Do not commit unrelated dirty files from other site sections.
