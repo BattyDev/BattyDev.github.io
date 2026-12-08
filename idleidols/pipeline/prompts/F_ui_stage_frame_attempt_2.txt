@@ -1,0 +1,22 @@
+Create exactly one finished concept art asset. Output one PNG at 9:16 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait.
+
+Mobile game vertical screenshot concept for an idle idol manager.
+Center: anime idol on stream (placeholder can be Mika-like soft lavender-haired adult woman), large character art occupying upper 55% of the screen.
+Lower area: empty dark translucent panel reserved for big upgrade buttons (do not render tiny unreadable UI text; use simple labeled blocks only if needed: "HYPE", "UPGRADE", coin counter).
+Portrait phone frame, thumb-friendly spacing, dark glamorous purple-pink night palette, clean modern idle-game HUD mock, not a photo of a real phone.
+Anime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked
+Avoid: cluttered RPG HUD, desktop layout, tiny icons, fake Latin gibberish walls of text
+Avoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore
+
+Mika Aoi character lock
+- Short lavender bob, slightly messy bangs
+- Large aqua eyes with gentle highlight
+- Tiny silver star hairpin on the left side
+- Soft shy-to-warm expression arc (nervous → confident cute)
+- Palette: lavender hair, aqua eyes, blush pink accents, cream skin
+- Adult face/body language; never child-coded
+
+Attached reference roles
+Use A for the on-stream idol’s facial identity and signature styling.
+
+Layout is the deliverable. Draw a full-bleed 9:16 game viewport split into two clearly bounded zones. The boundary is a straight horizontal seam exactly 55% down from the top (around y=920 on a 1672 px high image). The idol scene ends and clips at this line. Start the dark translucent upgrade sheet at that line and extend it continuously across the lower 45%, with substantial empty panel above the bottom controls. Fit the idol by pulling back or clipping at the seam. The upper edge of the dark upgrade sheet must be visibly above the three-fifths height mark. Keep the buttons and counter clean and legible.

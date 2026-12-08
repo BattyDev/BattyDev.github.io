@@ -1,0 +1,20 @@
+Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.
+
+Using the attached Mika Aoi references, unmistakably the same person.
+Glow Stage 1 Debut Cute: clean debut idol outfit (pastel sailor-idol inspired stage costume, not a school uniform setting), neat hair with star hairpin, soft pink makeup, confident shy smile, better beauty lighting, simple pastel studio backdrop, waist-up, polished mobile game character portrait.
+Should feel like a clear glow-up from a plain hoodie streamer within half a second.
+Anime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked
+Avoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore
+
+Mika Aoi character lock
+- Short lavender bob, slightly messy bangs
+- Large aqua eyes with gentle highlight
+- Tiny silver star hairpin on the left side
+- Soft shy-to-warm expression arc (nervous → confident cute)
+- Palette: lavender hair, aqua eyes, blush pink accents, cream skin
+- Adult face/body language; never child-coded
+
+Match the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.
+
+Attached reference roles
+A establishes identity. B establishes the rookie baseline and preserves face proportions, waist-up scale and lower crop for comparison.

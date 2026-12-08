@@ -1,0 +1,696 @@
+{
+    "source":  "CONCEPT_ART_PROMPTS.md",
+    "generation":  "Native imagegen, one independent request per image and attempt",
+    "reviewer":  "Independent visual QA. Candidates require owner approval.",
+    "resume":  "Keep existing approved and candidate files. For pending or interrupted requests, check the attempt record and existing output before issuing a new isolated generation. Resolve reference paths relative to this manifest. Each asset allows one initial attempt and two QA retries.",
+    "glowProgressionReview":  {
+                                  "status":  "passed",
+                                  "previewWidthPixels":  160,
+                                  "notes":  [
+                                                "Reviewed all four portraits side by side at 160 px each. Glow 0 to 1 reads through the shift from bedroom hoodie to stagewear and studio lighting. Glow 1 to 3 is the closest pair, with brighter sparkle, pink heart trim and a peace sign. Glow 5 reads through cooler aurora light, broad prismatic ribbons and a sleeker silhouette. Mika’s face, bob and pin remain consistent. Glow 1 and 5 share a hand-to-cheek pose."
+                                            ],
+                                  "ownerVerdict":  "approved"
+                              },
+    "assets":  [
+                   {
+                       "assetId":  "A",
+                       "title":  "Mika Aoi reference sheet",
+                       "filename":  "mika_ref_sheet.png",
+                       "promptFile":  "prompts/A_mika_ref_sheet.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 16:9 landscape. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nCharacter reference sheet for original anime idol \"Mika Aoi\", adult woman age 22, short lavender bob with slightly messy bangs, large aqua eyes, tiny silver star hairpin on left, soft blush, gentle shy smile.\nShow: front view, 3/4 view, side face close-up, neutral expression + soft smile + surprised cute expression.\nSimple clean white/light gray background, model-sheet layout, consistent face structure across panels, pastel soft idol colors (#F7C6D0, #7EC8E3, lavender), wearing plain oversized light gray hoodie for the sheet so costume does not distract.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded",
+                       "referenceImages":  [
+
+                                           ],
+                       "requestedAspectRatio":  "16:9",
+                       "actualImageDimensions":  {
+                                                     "width":  1672,
+                                                     "height":  941
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/A_mika_ref_sheet.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 16:9 landscape. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nCharacter reference sheet for original anime idol \"Mika Aoi\", adult woman age 22, short lavender bob with slightly messy bangs, large aqua eyes, tiny silver star hairpin on left, soft blush, gentle shy smile.\nShow: front view, 3/4 view, side face close-up, neutral expression + soft smile + surprised cute expression.\nSimple clean white/light gray background, model-sheet layout, consistent face structure across panels, pastel soft idol colors (#F7C6D0, #7EC8E3, lavender), wearing plain oversized light gray hoodie for the sheet so costume does not distract.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded",
+                                                      "referenceImages":  [
+
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/mika_ref_sheet.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1672,
+                                                                                    "height":  941
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  10,
+                                                                            "eyes":  9.5,
+                                                                            "hairpin":  9,
+                                                                            "adultAppearance":  8.5,
+                                                                            "anatomyAndArtifacts":  8.5,
+                                                                            "costume":  9,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  10,
+                                                                            "mobileReadability":  8.5,
+                                                                            "publicSuitability":  10
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "All requested views and expressions, stable jaw, eyes and bob, and star on Mika’s left. Pin is slightly prominent in close-ups and small full-body fingers are soft. The hoodie’s long hem partly hides shorts. Reads adult and public-safe."
+                                                                      ],
+                                                      "status":  "approved"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  9.5,
+                                             "facialStructure":  9.5,
+                                             "hair":  10,
+                                             "eyes":  9.5,
+                                             "hairpin":  9,
+                                             "adultAppearance":  8.5,
+                                             "anatomyAndArtifacts":  8.5,
+                                             "costume":  9,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  10,
+                                             "mobileReadability":  8.5,
+                                             "publicSuitability":  10
+                                         },
+                       "reviewNotes":  [
+                                           "All requested views and expressions, stable jaw, eyes and bob, and star on Mika’s left. Pin is slightly prominent in close-ups and small full-body fingers are soft. The hoodie’s long hem partly hides shorts. Reads adult and public-safe."
+                                       ],
+                       "status":  "approved",
+                       "candidatePath":  "../assets/concepts/mika_ref_sheet.png"
+                   },
+                   {
+                       "assetId":  "B",
+                       "title":  "Glow 0 · Rookie",
+                       "filename":  "mika_glow_0.png",
+                       "promptFile":  "prompts/B_mika_glow_0.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi reference, same face, hair, aqua eyes, silver star hairpin.\nGlow Stage 0 Rookie: awkward bedroom streamer vibe, oversized plain hoodie, minimal makeup, nervous small smile, sitting in front of a cheap phone ring-light, messy but cozy room bokeh behind her, soft underexposed amateur lighting, cute but not glamorous yet, waist-up portrait, looking slightly off-camera at a webcam.\nComposition leaves a little empty space at bottom for future UI captions.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA is the authoritative character sheet.",
+                       "referenceImages":  [
+                                               {
+                                                   "assetId":  "A",
+                                                   "path":  "../assets/concepts/mika_ref_sheet.png"
+                                               }
+                                           ],
+                       "requestedAspectRatio":  "3:4",
+                       "actualImageDimensions":  {
+                                                     "width":  1086,
+                                                     "height":  1448
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/B_mika_glow_0.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi reference, same face, hair, aqua eyes, silver star hairpin.\nGlow Stage 0 Rookie: awkward bedroom streamer vibe, oversized plain hoodie, minimal makeup, nervous small smile, sitting in front of a cheap phone ring-light, messy but cozy room bokeh behind her, soft underexposed amateur lighting, cute but not glamorous yet, waist-up portrait, looking slightly off-camera at a webcam.\nComposition leaves a little empty space at bottom for future UI captions.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA is the authoritative character sheet.",
+                                                      "referenceImages":  [
+                                                                              {
+                                                                                  "assetId":  "A",
+                                                                                  "path":  "../assets/concepts/mika_ref_sheet.png"
+                                                                              }
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/mika_glow_0.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1086,
+                                                                                    "height":  1448
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  9.5,
+                                                                            "hairpin":  9.5,
+                                                                            "adultAppearance":  8.5,
+                                                                            "anatomyAndArtifacts":  9.5,
+                                                                            "costume":  10,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  8.5,
+                                                                            "mobileReadability":  9.5,
+                                                                            "publicSuitability":  10
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Strong reference match and immediately readable rookie bedroom stream. Desk edge gives limited caption space and hair sits close to top boundary."
+                                                                      ],
+                                                      "status":  "approved"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  9.5,
+                                             "facialStructure":  9.5,
+                                             "hair":  9.5,
+                                             "eyes":  9.5,
+                                             "hairpin":  9.5,
+                                             "adultAppearance":  8.5,
+                                             "anatomyAndArtifacts":  9.5,
+                                             "costume":  10,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  8.5,
+                                             "mobileReadability":  9.5,
+                                             "publicSuitability":  10
+                                         },
+                       "reviewNotes":  [
+                                           "Strong reference match and immediately readable rookie bedroom stream. Desk edge gives limited caption space and hair sits close to top boundary."
+                                       ],
+                       "status":  "approved",
+                       "candidatePath":  "../assets/concepts/mika_glow_0.png"
+                   },
+                   {
+                       "assetId":  "C",
+                       "title":  "Glow 1 · Debut Cute",
+                       "filename":  "mika_glow_1.png",
+                       "promptFile":  "prompts/C_mika_glow_1.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi references, unmistakably the same person.\nGlow Stage 1 Debut Cute: clean debut idol outfit (pastel sailor-idol inspired stage costume, not a school uniform setting), neat hair with star hairpin, soft pink makeup, confident shy smile, better beauty lighting, simple pastel studio backdrop, waist-up, polished mobile game character portrait.\nShould feel like a clear glow-up from a plain hoodie streamer within half a second.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA establishes identity. B establishes the rookie baseline and preserves face proportions, waist-up scale and lower crop for comparison.",
+                       "referenceImages":  [
+                                               {
+                                                   "assetId":  "A",
+                                                   "path":  "../assets/concepts/mika_ref_sheet.png"
+                                               },
+                                               {
+                                                   "assetId":  "B",
+                                                   "path":  "../assets/concepts/mika_glow_0.png"
+                                               }
+                                           ],
+                       "requestedAspectRatio":  "3:4",
+                       "actualImageDimensions":  {
+                                                     "width":  1086,
+                                                     "height":  1448
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/C_mika_glow_1.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi references, unmistakably the same person.\nGlow Stage 1 Debut Cute: clean debut idol outfit (pastel sailor-idol inspired stage costume, not a school uniform setting), neat hair with star hairpin, soft pink makeup, confident shy smile, better beauty lighting, simple pastel studio backdrop, waist-up, polished mobile game character portrait.\nShould feel like a clear glow-up from a plain hoodie streamer within half a second.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA establishes identity. B establishes the rookie baseline and preserves face proportions, waist-up scale and lower crop for comparison.",
+                                                      "referenceImages":  [
+                                                                              {
+                                                                                  "assetId":  "A",
+                                                                                  "path":  "../assets/concepts/mika_ref_sheet.png"
+                                                                              },
+                                                                              {
+                                                                                  "assetId":  "B",
+                                                                                  "path":  "../assets/concepts/mika_glow_0.png"
+                                                                              }
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/mika_glow_1.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1086,
+                                                                                    "height":  1448
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  9.5,
+                                                                            "hairpin":  9.5,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  9,
+                                                                            "mobileReadability":  9,
+                                                                            "publicSuitability":  10
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Sailor collar, stage frills and gentle smile read clearly. Hair grazes the top, while the face stays sharp and recognizable. Costume hue and detail sit close to Glow 3."
+                                                                      ],
+                                                      "status":  "approved"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  9.5,
+                                             "facialStructure":  9.5,
+                                             "hair":  9.5,
+                                             "eyes":  9.5,
+                                             "hairpin":  9.5,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  9,
+                                             "costume":  9.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  9,
+                                             "mobileReadability":  9,
+                                             "publicSuitability":  10
+                                         },
+                       "reviewNotes":  [
+                                           "Sailor collar, stage frills and gentle smile read clearly. Hair grazes the top, while the face stays sharp and recognizable. Costume hue and detail sit close to Glow 3."
+                                       ],
+                       "status":  "approved",
+                       "candidatePath":  "../assets/concepts/mika_glow_1.png"
+                   },
+                   {
+                       "assetId":  "D",
+                       "title":  "Glow 3 · Uwu Pro",
+                       "filename":  "mika_glow_3.png",
+                       "promptFile":  "prompts/D_mika_glow_3.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi reference, same identity.\nGlow Stage 3 Uwu Pro: full cute idol costume with heart accents and pastel frills, practiced peace-sign pose, sparkling eye highlights, slight heart-shaped catchlights okay, glossy lips soft not sensual-explicit, stage-ready posture, soft pink-lavender bokeh and subtle sparkle particles, waist-up hero portrait for a mobile idle game.\nReadable silhouette, higher saturation than debut, still tasteful and wholesome-glam.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA is the authoritative character sheet.",
+                       "referenceImages":  [
+                                               {
+                                                   "assetId":  "A",
+                                                   "path":  "../assets/concepts/mika_ref_sheet.png"
+                                               }
+                                           ],
+                       "requestedAspectRatio":  "3:4",
+                       "actualImageDimensions":  {
+                                                     "width":  1086,
+                                                     "height":  1448
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/D_mika_glow_3.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi reference, same identity.\nGlow Stage 3 Uwu Pro: full cute idol costume with heart accents and pastel frills, practiced peace-sign pose, sparkling eye highlights, slight heart-shaped catchlights okay, glossy lips soft not sensual-explicit, stage-ready posture, soft pink-lavender bokeh and subtle sparkle particles, waist-up hero portrait for a mobile idle game.\nReadable silhouette, higher saturation than debut, still tasteful and wholesome-glam.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA is the authoritative character sheet.",
+                                                      "referenceImages":  [
+                                                                              {
+                                                                                  "assetId":  "A",
+                                                                                  "path":  "../assets/concepts/mika_ref_sheet.png"
+                                                                              }
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/mika_glow_3.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1086,
+                                                                                    "height":  1448
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  10,
+                                                                            "hairpin":  9.5,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  9,
+                                                                            "mobileReadability":  9.5,
+                                                                            "publicSuitability":  9.5
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Clear midgame escalation, stable identity, credible peace-sign hand and heart catchlights. Topmost hair grazes the frame. The detailed trim remains legible at a glance."
+                                                                      ],
+                                                      "status":  "approved"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  9.5,
+                                             "facialStructure":  9.5,
+                                             "hair":  9.5,
+                                             "eyes":  10,
+                                             "hairpin":  9.5,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  9,
+                                             "costume":  9.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  9,
+                                             "mobileReadability":  9.5,
+                                             "publicSuitability":  9.5
+                                         },
+                       "reviewNotes":  [
+                                           "Clear midgame escalation, stable identity, credible peace-sign hand and heart catchlights. Topmost hair grazes the frame. The detailed trim remains legible at a glance."
+                                       ],
+                       "status":  "approved",
+                       "candidatePath":  "../assets/concepts/mika_glow_3.png"
+                   },
+                   {
+                       "assetId":  "E",
+                       "title":  "Glow 5 · Eternal Bias",
+                       "filename":  "mika_glow_5.png",
+                       "promptFile":  "prompts/E_mika_glow_5.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi reference, same identity.\nGlow Stage 5 Eternal Bias: legendary aurora-pastel concert fashion, elegant rather than cluttered, flowing accent ribbons, soft luminous aura, confident warm smile, premium mobile gacha 5-star presentation, waist-up, cinematic rim light, still clearly Mika with lavender bob and silver star hairpin.\nThis is the endgame fantasy poster players chase — breathtaking but not NSFW.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA is the authoritative character sheet.",
+                       "referenceImages":  [
+                                               {
+                                                   "assetId":  "A",
+                                                   "path":  "../assets/concepts/mika_ref_sheet.png"
+                                               }
+                                           ],
+                       "requestedAspectRatio":  "3:4",
+                       "actualImageDimensions":  {
+                                                     "width":  1086,
+                                                     "height":  1448
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/E_mika_glow_5.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 3:4 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait. Match waist-up framing and face scale across the progression.\n\nUsing the attached Mika Aoi reference, same identity.\nGlow Stage 5 Eternal Bias: legendary aurora-pastel concert fashion, elegant rather than cluttered, flowing accent ribbons, soft luminous aura, confident warm smile, premium mobile gacha 5-star presentation, waist-up, cinematic rim light, still clearly Mika with lavender bob and silver star hairpin.\nThis is the endgame fantasy poster players chase — breathtaking but not NSFW.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nMatch the reference exactly: same face structure, same lavender bob length, same aqua eye color, keep the tiny silver star hairpin on the left, adult proportions, only change outfit/lighting/pose for the new Glow Stage. Do not redesign the character.\n\nAttached reference roles\nA is the authoritative character sheet.",
+                                                      "referenceImages":  [
+                                                                              {
+                                                                                  "assetId":  "A",
+                                                                                  "path":  "../assets/concepts/mika_ref_sheet.png"
+                                                                              }
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/mika_glow_5.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1086,
+                                                                                    "height":  1448
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  9.5,
+                                                                            "hairpin":  9.5,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  9,
+                                                                            "mobileReadability":  9,
+                                                                            "publicSuitability":  9.5
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Aurora stage, prismatic ribbons and couture silhouette clearly distinguish Stage 5 from Stage 3. Upper hair grazes the frame. Some bright ribbon edges overlap costume folds."
+                                                                      ],
+                                                      "status":  "approved"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  9.5,
+                                             "facialStructure":  9.5,
+                                             "hair":  9.5,
+                                             "eyes":  9.5,
+                                             "hairpin":  9.5,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  9,
+                                             "costume":  9.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  9,
+                                             "mobileReadability":  9,
+                                             "publicSuitability":  9.5
+                                         },
+                       "reviewNotes":  [
+                                           "Aurora stage, prismatic ribbons and couture silhouette clearly distinguish Stage 5 from Stage 3. Upper hair grazes the frame. Some bright ribbon edges overlap costume folds."
+                                       ],
+                       "status":  "approved",
+                       "candidatePath":  "../assets/concepts/mika_glow_5.png"
+                   },
+                   {
+                       "assetId":  "F",
+                       "title":  "Mobile stage UI",
+                       "filename":  "ui_stage_frame.png",
+                       "promptFile":  "prompts/F_ui_stage_frame.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 9:16 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nMobile game vertical screenshot concept for an idle idol manager.\nCenter: anime idol on stream (placeholder can be Mika-like soft lavender-haired adult woman), large character art occupying upper 55% of the screen.\nLower area: empty dark translucent panel reserved for big upgrade buttons (do not render tiny unreadable UI text; use simple labeled blocks only if needed: \"HYPE\", \"UPGRADE\", coin counter).\nPortrait phone frame, thumb-friendly spacing, dark glamorous purple-pink night palette, clean modern idle-game HUD mock, not a photo of a real phone.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: cluttered RPG HUD, desktop layout, tiny icons, fake Latin gibberish walls of text\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nAttached reference roles\nUse A for the on-stream idol’s facial identity and signature styling.",
+                       "referenceImages":  [
+                                               {
+                                                   "assetId":  "A",
+                                                   "path":  "../assets/concepts/mika_ref_sheet.png"
+                                               }
+                                           ],
+                       "requestedAspectRatio":  "9:16",
+                       "actualImageDimensions":  {
+                                                     "width":  941,
+                                                     "height":  1672
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/F_ui_stage_frame.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 9:16 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nMobile game vertical screenshot concept for an idle idol manager.\nCenter: anime idol on stream (placeholder can be Mika-like soft lavender-haired adult woman), large character art occupying upper 55% of the screen.\nLower area: empty dark translucent panel reserved for big upgrade buttons (do not render tiny unreadable UI text; use simple labeled blocks only if needed: \"HYPE\", \"UPGRADE\", coin counter).\nPortrait phone frame, thumb-friendly spacing, dark glamorous purple-pink night palette, clean modern idle-game HUD mock, not a photo of a real phone.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: cluttered RPG HUD, desktop layout, tiny icons, fake Latin gibberish walls of text\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nAttached reference roles\nUse A for the on-stream idol’s facial identity and signature styling.",
+                                                      "referenceImages":  [
+                                                                              {
+                                                                                  "assetId":  "A",
+                                                                                  "path":  "../assets/concepts/mika_ref_sheet.png"
+                                                                              }
+                                                                          ],
+                                                      "outputPath":  "rejected/ui_stage_frame_attempt_1.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  941,
+                                                                                    "height":  1672
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  9.5,
+                                                                            "hairpin":  9.5,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  6.5,
+                                                                            "mobileReadability":  9,
+                                                                            "publicSuitability":  10
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Crisp 9:16 mockup with clean actions. The lower panel began around y=1077 of 1672 (64.4%), leaving 35.6% for controls against 45% specified. Retry for the intended layout proportions."
+                                                                      ],
+                                                      "status":  "rejected"
+                                                  },
+                                                  {
+                                                      "attempt":  2,
+                                                      "promptFile":  "prompts/F_ui_stage_frame_attempt_2.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 9:16 portrait. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nMobile game vertical screenshot concept for an idle idol manager.\nCenter: anime idol on stream (placeholder can be Mika-like soft lavender-haired adult woman), large character art occupying upper 55% of the screen.\nLower area: empty dark translucent panel reserved for big upgrade buttons (do not render tiny unreadable UI text; use simple labeled blocks only if needed: \"HYPE\", \"UPGRADE\", coin counter).\nPortrait phone frame, thumb-friendly spacing, dark glamorous purple-pink night palette, clean modern idle-game HUD mock, not a photo of a real phone.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: cluttered RPG HUD, desktop layout, tiny icons, fake Latin gibberish walls of text\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore\n\nMika Aoi character lock\n- Short lavender bob, slightly messy bangs\n- Large aqua eyes with gentle highlight\n- Tiny silver star hairpin on the left side\n- Soft shy-to-warm expression arc (nervous → confident cute)\n- Palette: lavender hair, aqua eyes, blush pink accents, cream skin\n- Adult face/body language; never child-coded\n\nAttached reference roles\nUse A for the on-stream idol’s facial identity and signature styling.\n\nLayout is the deliverable. Draw a full-bleed 9:16 game viewport split into two clearly bounded zones. The boundary is a straight horizontal seam exactly 55% down from the top (around y=920 on a 1672 px high image). The idol scene ends and clips at this line. Start the dark translucent upgrade sheet at that line and extend it continuously across the lower 45%, with substantial empty panel above the bottom controls. Fit the idol by pulling back or clipping at the seam. The upper edge of the dark upgrade sheet must be visibly above the three-fifths height mark. Keep the buttons and counter clean and legible.",
+                                                      "referenceImages":  [
+                                                                              {
+                                                                                  "assetId":  "A",
+                                                                                  "path":  "../assets/concepts/mika_ref_sheet.png"
+                                                                              }
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/ui_stage_frame.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  941,
+                                                                                    "height":  1672
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  9.5,
+                                                                            "facialStructure":  9.5,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  9.5,
+                                                                            "hairpin":  9.5,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  10,
+                                                                            "mobileReadability":  9.5,
+                                                                            "publicSuitability":  10
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Crisp 9:16 layout. The upgrade panel starts around y=924 of 1672 (55.3%), with a dark empty center, large action labels and legible coin counter. The microphone and ring light crop at the edge."
+                                                                      ],
+                                                      "status":  "approved_layout"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  9.5,
+                                             "facialStructure":  9.5,
+                                             "hair":  9.5,
+                                             "eyes":  9.5,
+                                             "hairpin":  9.5,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  9,
+                                             "costume":  9.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  10,
+                                             "mobileReadability":  9.5,
+                                             "publicSuitability":  10
+                                         },
+                       "reviewNotes":  [
+                                           "Crisp 9:16 layout. The upgrade panel starts around y=924 of 1672 (55.3%), with a dark empty center, large action labels and legible coin counter. The microphone and ring light crop at the edge."
+                                       ],
+                       "status":  "approved_layout",
+                       "candidatePath":  "../assets/concepts/ui_stage_frame.png"
+                   },
+                   {
+                       "assetId":  "G",
+                       "title":  "Archetype lineup",
+                       "filename":  "archetypes_lineup.png",
+                       "promptFile":  "prompts/G_archetypes_lineup.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 16:9 landscape. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nThree original adult anime idol women standing in a row as archetype lineup for a mobile game, full knees-up or waist-up, clear visual contrast:\n1) Soft: lavender short bob, pastel cozy cute, gentle smile (Mika-like).\n2) Bright: warm orange-brown twin tails or energetic ponytail, genki fist-pump pose, sunny colors.\n3) Cool: sleek dark hair, sharp eyeliner, stylish black-silver outfit, confident smirk.\nSame art style across all three, clean studio backdrop, labeled subtly under each ONLY if text is clean: Soft / Bright / Cool.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore",
+                       "referenceImages":  [
+
+                                           ],
+                       "requestedAspectRatio":  "16:9",
+                       "actualImageDimensions":  {
+                                                     "width":  1672,
+                                                     "height":  941
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/G_archetypes_lineup.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 16:9 landscape. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nThree original adult anime idol women standing in a row as archetype lineup for a mobile game, full knees-up or waist-up, clear visual contrast:\n1) Soft: lavender short bob, pastel cozy cute, gentle smile (Mika-like).\n2) Bright: warm orange-brown twin tails or energetic ponytail, genki fist-pump pose, sunny colors.\n3) Cool: sleek dark hair, sharp eyeliner, stylish black-silver outfit, confident smirk.\nSame art style across all three, clean studio backdrop, labeled subtly under each ONLY if text is clean: Soft / Bright / Cool.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore",
+                                                      "referenceImages":  [
+
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/archetypes_lineup.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1672,
+                                                                                    "height":  941
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  null,
+                                                                            "facialStructure":  9,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  null,
+                                                                            "hairpin":  null,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  8.5,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  9.5,
+                                                                            "mobileReadability":  9.5,
+                                                                            "publicSuitability":  9
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Silhouettes, colors, poses and labels differentiate Soft, Bright and Cool quickly. The mid-thigh crop captures each costume concept. Bright’s raised thumb knuckle is slightly simplified."
+                                                                      ],
+                                                      "status":  "approved_direction"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  null,
+                                             "facialStructure":  9,
+                                             "hair":  9.5,
+                                             "eyes":  null,
+                                             "hairpin":  null,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  8.5,
+                                             "costume":  9.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  9.5,
+                                             "mobileReadability":  9.5,
+                                             "publicSuitability":  9
+                                         },
+                       "reviewNotes":  [
+                                           "Silhouettes, colors, poses and labels differentiate Soft, Bright and Cool quickly. The mid-thigh crop captures each costume concept. Bright’s raised thumb knuckle is slightly simplified."
+                                       ],
+                       "status":  "approved_direction",
+                       "candidatePath":  "../assets/concepts/archetypes_lineup.png"
+                   },
+                   {
+                       "assetId":  "H",
+                       "title":  "Tips and hearts",
+                       "filename":  "juice_tips.png",
+                       "promptFile":  "prompts/H_juice_tips.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 1:1 square. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nClose waist-up anime idol stream moment, soft lavender-haired adult woman, fans tipping: floating translucent hearts, gold coin bursts, soft glow, chat-like heart emotes in background blur, joyful expression, mobile game VFX concept sheet vibe, dark stage lighting.\nNo readable chat usernames. Emphasize juicy feedback particles for an idle tap.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore",
+                       "referenceImages":  [
+
+                                           ],
+                       "requestedAspectRatio":  "1:1",
+                       "actualImageDimensions":  {
+                                                     "width":  1254,
+                                                     "height":  1254
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/H_juice_tips.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 1:1 square. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nClose waist-up anime idol stream moment, soft lavender-haired adult woman, fans tipping: floating translucent hearts, gold coin bursts, soft glow, chat-like heart emotes in background blur, joyful expression, mobile game VFX concept sheet vibe, dark stage lighting.\nNo readable chat usernames. Emphasize juicy feedback particles for an idle tap.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore",
+                                                      "referenceImages":  [
+
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/juice_tips.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1254,
+                                                                                    "height":  1254
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  null,
+                                                                            "facialStructure":  9,
+                                                                            "hair":  9.5,
+                                                                            "eyes":  null,
+                                                                            "hairpin":  null,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  8.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  9.5,
+                                                                            "mobileReadability":  9.5,
+                                                                            "publicSuitability":  9
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Square composition with legible tips and hearts around the hand-heart pose and clean blurred emotes. Costume neckline is lower than the Glow ladder. The effects remain the focus."
+                                                                      ],
+                                                      "status":  "approved_mood"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  null,
+                                             "facialStructure":  9,
+                                             "hair":  9.5,
+                                             "eyes":  null,
+                                             "hairpin":  null,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  9,
+                                             "costume":  8.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  9.5,
+                                             "mobileReadability":  9.5,
+                                             "publicSuitability":  9
+                                         },
+                       "reviewNotes":  [
+                                           "Square composition with legible tips and hearts around the hand-heart pose and clean blurred emotes. Costume neckline is lower than the Glow ladder. The effects remain the focus."
+                                       ],
+                       "status":  "approved_mood",
+                       "candidatePath":  "../assets/concepts/juice_tips.png"
+                   },
+                   {
+                       "assetId":  "I",
+                       "title":  "World Tour",
+                       "filename":  "world_tour.png",
+                       "promptFile":  "prompts/I_world_tour.txt",
+                       "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 16:9 landscape. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nKey art for a season prestige reset called World Tour: anime idol agency manager fantasy, adult idol in travel-concert fashion under airport/stadium lights montage, spark motif currency hinted as tiny stars, hopeful comeback energy, cinematic wide banner for a mobile game event header.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore",
+                       "referenceImages":  [
+
+                                           ],
+                       "requestedAspectRatio":  "16:9",
+                       "actualImageDimensions":  {
+                                                     "width":  1672,
+                                                     "height":  941
+                                                 },
+                       "generationAttempts":  [
+                                                  {
+                                                      "attempt":  1,
+                                                      "promptFile":  "prompts/I_world_tour.txt",
+                                                      "exactGenerationPrompt":  "Create exactly one finished concept art asset. Output one PNG at 16:9 landscape. Follow this explicit canvas ratio and layout where the global house style mentions portrait.\n\nKey art for a season prestige reset called World Tour: anime idol agency manager fantasy, adult idol in travel-concert fashion under airport/stadium lights montage, spark motif currency hinted as tiny stars, hopeful comeback energy, cinematic wide banner for a mobile game event header.\nAnime game concept art, modern mobile gacha-idol presentation, clean lines, soft cel shading, readable at phone size, vertical portrait composition, adult woman clearly about 22 years old, tasteful glamorous cute idol aesthetic, vibrant but not neon-noise, high clarity face, big expressive eyes, polished commercial game key art, no photorealism, no 3D render look, no extra fingers, no watermark, no UI text unless asked\nAvoid: NSFW, explicit, lingerie focus, fetish, underage, childlike proportions, school classroom setting, real celebrity likeness, messy background clutter, tiny unreadable details, heavy grain, blurry face, extra limbs, text gibberish on clothes, western cartoon proportions, horror, gore",
+                                                      "referenceImages":  [
+
+                                                                          ],
+                                                      "outputPath":  "../assets/concepts/world_tour.png",
+                                                      "actualImageDimensions":  {
+                                                                                    "width":  1672,
+                                                                                    "height":  941
+                                                                                },
+                                                      "qualityScores":  {
+                                                                            "identity":  null,
+                                                                            "facialStructure":  9,
+                                                                            "hair":  null,
+                                                                            "eyes":  null,
+                                                                            "hairpin":  null,
+                                                                            "adultAppearance":  9,
+                                                                            "anatomyAndArtifacts":  9,
+                                                                            "costume":  9.5,
+                                                                            "style":  9.5,
+                                                                            "compositionAndAspectRatio":  9.5,
+                                                                            "mobileReadability":  9,
+                                                                            "publicSuitability":  9.5
+                                                                        },
+                                                      "reviewNotes":  [
+                                                                          "Clear 16:9 airport and concert montage with distinct luggage, plane, stadium and route-globe cues. The foreground hand is plausible in perspective and a fingertip grazes the bottom frame."
+                                                                      ],
+                                                      "status":  "approved_mood"
+                                                  }
+                                              ],
+                       "qualityScores":  {
+                                             "identity":  null,
+                                             "facialStructure":  9,
+                                             "hair":  null,
+                                             "eyes":  null,
+                                             "hairpin":  null,
+                                             "adultAppearance":  9,
+                                             "anatomyAndArtifacts":  9,
+                                             "costume":  9.5,
+                                             "style":  9.5,
+                                             "compositionAndAspectRatio":  9.5,
+                                             "mobileReadability":  9,
+                                             "publicSuitability":  9.5
+                                         },
+                       "reviewNotes":  [
+                                           "Clear 16:9 airport and concert montage with distinct luggage, plane, stadium and route-globe cues. The foreground hand is plausible in perspective and a fingertip grazes the bottom frame."
+                                       ],
+                       "status":  "approved_mood",
+                       "candidatePath":  "../assets/concepts/world_tour.png"
+                   }
+               ],
+    "ownerApproval":  {
+                          "date":  "2026-12-08",
+                          "document":  "APPROVAL.md",
+                          "summary":  "A-E canon approved; F layout; G direction; H-I mood only (not Mika identity)"
+                      }
+}
