@@ -232,3 +232,34 @@ idleidols/assets/idols/mika_aoi/stage_0.webp … stage_5.webp
 - [ ] No unreadable costume text  
 
 If Glow 0→1→3→5 aren’t obviously “more cute / more expensive fans” in under a second, regenerate before coding art into the shell.
+
+---
+
+## Motion companions (after stills lock)
+
+The game’s MVP “watch loop” uses **layered stills**, not Live2D. For each keeper Glow still you love, generate these companions from the **same image as reference**:
+
+### Prompt J — Eyes closed (blink plate)
+
+```text
+Using the attached image as an exact reference, reproduce the same character, pose, outfit, lighting, and crop. Only change the eyes to a natural closed blink (soft eyelids, same makeup). Do not move the head or change the hairstyle. Transparent or matched background as source. Adult anime idol, same identity.
+[PASTE GLOBAL STYLE BLOCK]
+[PASTE GLOBAL NEGATIVE BLOCK]
+```
+
+### Prompt K — Sparkle / FX fringe overlay
+
+```text
+Transparent-background sparkle and soft heart-particle fringe overlay designed to sit on top of the attached idol portrait. No face, no body — only tasteful glitter, light streaks, and tiny hearts around where the character would be, matching the lighting color of the reference. Mobile game VFX plate.
+Avoid: opaque background, covering the center face area with dense particles, NSFW
+```
+
+### Prompt L — Idle motion video (Tier 2, later)
+
+Only after Glow stills + blink plates are final:
+
+```text
+Subtle seamless idle loop from this anime idol portrait: gentle breathing, tiny hair drift, occasional blink, no big head turns, no morphing face, keep identity rock solid, 2-4 seconds, loopable, tasteful, not hyper-animated.
+```
+
+Drop motion keepers beside the stills in `assets/concepts/` as `mika_glow_N_eyes_shut.png`, `mika_glow_N_fx.png`, etc.

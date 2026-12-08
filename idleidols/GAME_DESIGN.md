@@ -509,8 +509,9 @@ A future `idleidols/AGENTS.md` is the local law for tone, rating, and file layou
 **Phase A — Systems without art dependency:** numbers, save, offline, upgrades, fake placeholder idols (silhouette + color).  
 **Phase B — Pipeline:** bible → prompts → batch stage art → wire art keys.  
 **Phase C — Content firehose:** 8–12 idols, bond scenes, events.  
-**Phase D — Spectacle:** breakthrough animation, concert staging, prestige reel.  
-**Phase E — Liveops-lite:** weekly JSON event packs dropped as static files.
+**Phase D — Watch-loop + spectacle:** layered puppet, breakthrough makeover, then concert/Tour reel.  
+**Phase E — Liveops-lite:** weekly JSON event packs dropped as static files.  
+**Phase F — Motion upgrade (optional):** idle WebM loops, then Live2D/Spine only if stills+layers aren’t enough.
 
 ---
 
@@ -557,18 +558,140 @@ Event types:
 
 ---
 
-## 16. Audio & juice
+## 16. Character presence & animation (watch loop)
+
+Players should feel they opened an idol stream, not a spreadsheet with a portrait. **Watching her** is a first-class loop beside upgrading.
+
+### 16.1 Design principle
+
+Motion budget goes to the **featured idol**, not the HUD.
+
+| Always on (idle watch) | On interaction | Rare spectacle |
+|---|---|---|
+| Breathe / sway | Hype reaction | Glow breakthrough makeover |
+| Blink | Tip heart burst | Concert / Tour reel |
+| Soft eye-shine / sparkle drift | Expression swap | Prestige highlight |
+| Ambient stage light pulse | Outfit piece equip flash | |
+
+If the character is static for more than ~2 seconds with zero micro-motion, the game feels dead.
+
+### 16.2 Tech ladder (Pages + AI art friendly)
+
+Do **not** start with Live2D/Spine. Those are best-in-class for idol home screens but fight a solo vanilla/AI pipeline (rigging cost, runtime weight, licensing). Climb only if the watch-loop still feels thin after Layered + clips.
+
+#### Tier 0 — MVP “alive portrait” (ship this)
+
+Stack a few PNG/WebP layers in a `#stage` and animate with CSS/JS:
+
+```text
+stage/
+  back_glow.webp      # soft radial, slow opacity pulse
+  body.webp           # torso + outfit (per Glow Stage)
+  face_base.webp      # head without eyes (or full face)
+  eyes_open.webp
+  eyes_shut.webp      # blink swap every 3–6s
+  brow_blush.webp     # optional emotion tint
+  front_fx.webp       # sparkles / hearts fringe (higher Glow)
+```
+
+Behaviors:
+
+- **Breathe:** `transform: translateY + scale` ~2.5–4s ease-in-out on the whole puppet (amplitude tiny: 2–4px / 1.01 scale).  
+- **Blink:** swap eyes layer 80–120ms closed, random interval.  
+- **Idle sway:** very slight rotate ±0.6°.  
+- **Parallax (optional):** pointer/tilt shifts front_fx opposite body by a few px.  
+- **Hype:** short squash-stretch + expression layer (`eyes_sparkle`, `mouth_open`) for 300–500ms, then return to idle.  
+- **Reduced motion:** freeze puppet; keep particle bursts minimal or off.
+
+Performance: only the **featured** idol is layered/animated. Roster thumbs stay static.
+
+#### Tier 1 — Expression kit + equip pops
+
+Per idol Glow Stage, small expression pack:
+
+- `neutral`, `happy`, `shy_uwu`, `hype`, `touched` (Hearts gift)
+
+Triggered by game events (upgrade bought, near Glow fill, offline claim). Still image swaps or 2-frame mouths — not full lip sync.
+
+Outfit buys play a **wardrobe flash**: brief white dissolve, new body layer, tiny confetti.
+
+#### Tier 2 — Short loop clips (AI-assisted)
+
+For Glow Stages that deserve “she’s really live”:
+
+- 2–4s seamless **WebM/VP9** (with alpha if feasible) or sprite sheet of idle motion (hair drift, blink baked, light sway).  
+- Generate via ChatGPT/video tools or AnimateDiff-style pipelines from the locked still; QC for face stability.  
+- Use as `<video muted loop playsinline>` behind or instead of layered still when `prefers-reduced-motion` is off and battery/network OK.  
+- Fallback: Tier 0 layers.
+
+File budget target: ≤ ~800KB–1.5MB per featured idle loop; one active loop at a time.
+
+#### Tier 3 — Live2D / Spine (optional endgame)
+
+Only if we want BanG Dream–style home intimacy:
+
+- Requires dedicated rigging (not fully AI-automated).  
+- Cubism/Spine runtime + model size must stay mobile-safe.  
+- Treat as a **premium presentation upgrade** for main cast after the economy ships — not a blocker for MVP.
+
+### 16.3 Spectacle animations (must feel expensive)
+
+**Glow breakthrough (the money shot):**
+
+1. Dim stage, spotlight on idol (0.3s).  
+2. Spin/flash wardrobe silhouette or curtain wipe (0.8–1.5s).  
+3. Crossfade layers Stage N → N+1 (or swap video).  
+4. Fan-chat flood + coin/heart fountain (1.5s).  
+5. New idle breath starts; income ticker rolls up.
+
+Skipable after first view; never skip the art reveal on first breakthrough of a stage.
+
+**Offline claim:** short “stream ended” recap with one expression + coin count-up.  
+**Tour prestige:** 5–8s highlight reel stitching Glow art + peak Fans — can be sequenced stills + music sting if video is too heavy.
+
+### 16.4 AI pipeline for motion
+
+| Asset | How AI helps | Human/agent QC |
+|---|---|---|
+| Layer plates | Prompt “same pose, remove eyes / isolate sparkle overlay” from master still | Alignment pixel-check |
+| Blink / expression variants | Same face, new eyes/mouth only | Identity lock |
+| Idle WebM | Image-to-video from Glow still, low motion | No face melt, loop seam |
+| Breakthrough FX | Generative sparkles as transparent overlays | Readability at phone size |
+
+Prompt pack extension: after stills lock, generate **eyes_shut** and **front_fx** companions from the same Glow still before any video attempts.
+
+### 16.5 Watch-loop UX rules
+
+1. Featured idol is always animating lightly while the shop sheet is open — upgrades don’t hide her completely (use a bottom sheet, not a full-screen replace).  
+2. Tapping her is never “empty”; even at max Hype, play a cute reject/ack line + micro-react.  
+3. After 30s idle, play a rare ambient beat (stretch, wave, sip water) so AFK watching still pays emotionally.  
+4. Numbers may tick in the chrome; the eye should rest on her face.  
+5. Desktop: same portrait column — do not widen into a dead side panel without a second stream slot.
+
+### 16.6 MVP animation acceptance
+
+Ship when:
+
+- Mika Glow 0–1 each have breathe + blink.  
+- Hype produces a visible reaction every tap.  
+- Glow 0→1 breakthrough is a staged sequence, not an instant PNG swap.  
+- `prefers-reduced-motion` doesn’t brick the game.
+
+---
+
+## 17. Audio & juice
 
 - Soft UI ticks on Coin gain (optional mute).  
 - Chord sting on Glow breakthrough.  
 - Idle room tone very quiet.  
-- Floating +Coins, heart bursts, screen flash (respect `prefers-reduced-motion`).
+- Floating +Coins, heart bursts, screen flash (respect `prefers-reduced-motion`).  
+- Sync big juice to character reactions (tap her → hearts from her, not from a random HUD corner).
 
-Juice > more systems.
+Juice > more systems — but **character motion > coin popups** when budgets conflict.
 
 ---
 
-## 17. Technical architecture (Pages-friendly)
+## 18. Technical architecture (Pages-friendly)
 
 ```
 idleidols/
@@ -579,6 +702,7 @@ idleidols/
     state.js          # save model
     economy.js        # formulas
     loop.js           # tick + offline
+    stage.js          # layered idol puppet, blink/breathe/hype
     ui.js
     input.js          # gesture locks + hype
   data/
@@ -588,7 +712,8 @@ idleidols/
     balance.json
     events.json
   assets/
-    idols/...
+    idols/{id}/stage_{n}/   # body, eyes_open, eyes_shut, fx, optional idle.webm
+    concepts/               # pre-prod ChatGPT keepers
     ui/...
   pipeline/           # prompts + scripts for agents (not required at runtime)
   GAME_DESIGN.md
@@ -601,7 +726,7 @@ idleidols/
 
 ---
 
-## 18. Analytics & tuning (lightweight)
+## 19. Analytics & tuning (lightweight)
 
 Even without a backend, log locally:
 
@@ -620,7 +745,7 @@ Balance process:
 
 ---
 
-## 19. Monetization (optional, later)
+## 20. Monetization (optional, later)
 
 Allowed:
 
@@ -639,7 +764,7 @@ For a personal Pages game, **zero IAP is valid**. Design the loop to be complete
 
 ---
 
-## 20. Success metrics (design intent)
+## 21. Success metrics (design intent)
 
 A “good incremental” here means:
 
@@ -651,7 +776,7 @@ A “good incremental” here means:
 
 ---
 
-## 21. MVP scope (ship to /idleidols/)
+## 22. MVP scope (ship to /idleidols/)
 
 Must:
 
@@ -663,12 +788,14 @@ Must:
 - Mobile shell with zoom/gesture locks  
 - Save/load  
 - Placeholder or first-pass AI art for Mika stages 0–2  
+- Tier 0 stage puppet: breathe + blink + hype react + Glow breakthrough sequence  
 
 Nice:
 
 - Fan Club  
 - 2nd stream slot  
 - Tour prestige  
+- Expression kit + rare AFK beats  
 
 Later:
 
@@ -676,10 +803,11 @@ Later:
 - Concerts  
 - Events JSON  
 - Photocards  
+- Idle WebM loops / optional Live2D for mains  
 
 ---
 
-## 22. Starter cast (seed)
+## 23. Starter cast (seed)
 
 ### Mika Aoi — Soft (starter)
 Shy bedroom streamer → gentle uwu angel. Teaches Hearts and Glow.
@@ -700,7 +828,7 @@ Event luck / viral clips; comic relief without child coding. Name styling carefu
 
 ---
 
-## 23. Narrative tone
+## 24. Narrative tone
 
 Light management comedy + affection.
 
@@ -712,31 +840,34 @@ Avoid: ownership language that feels gross, blackmail plots, underage school set
 
 ---
 
-## 24. Risk register
+## 25. Risk register
 
 | Risk | Mitigation |
 |---|---|
 | Public repo + cute girl art drama | Clear adult design age; tasteful rating; QC gate |
-| Idle genre flatness | Glow rituals + fashion collection |
+| Idle genre flatness | Glow rituals + fashion collection + alive stage puppet |
 | Mobile zoom / scroll jank | Gesture locks from day one |
 | AI art inconsistency | Locked bible + reference sheet mandatory |
+| Static portrait = dead game | Tier 0 layered breathe/blink before new systems |
+| Live2D too early | Economy + layered watch-loop first; rig later only if needed |
 | Number inflation unreadability | Suffix formatting + soft prestige |
 | Scope explosion | MVP = Mika economy first |
 
 ---
 
-## 25. Immediate next build tasks
+## 26. Immediate next build tasks
 
 1. Shell `index.html` + gesture-safe CSS/JS.  
 2. `balance.json` + tick loop + offline.  
 3. Mika stages as placeholders → AI pipeline pass.  
-4. Upgrade rows + Glow breakthrough modal.  
-5. Save system.  
-6. Landing tile on battydev.com home.  
-7. Playtest pacing; adjust cost ratios.  
+4. `stage.js` layered puppet (breathe/blink/hype).  
+5. Upgrade rows + Glow breakthrough modal.  
+6. Save system.  
+7. Landing tile on battydev.com home.  
+8. Playtest pacing; adjust cost ratios.  
 
 ---
 
-## 26. One-line north star
+## 27. One-line north star
 
 **Leave for work with a rookie on stream; come home to a cuter idol and a fatter tip jar — then decide whether to cash into the next glow-up or save for the Tour.**

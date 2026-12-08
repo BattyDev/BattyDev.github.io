@@ -36,6 +36,7 @@
         <li><a href="#glow">Glow Stages</a></li>
         <li><a href="#economy">Economy &amp; pacing</a></li>
         <li><a href="#mobile">Mobile controls</a></li>
+        <li><a href="#watch">Watch loop &amp; animation</a></li>
         <li><a href="#ai">AI production pipeline</a></li>
         <li><a href="#mvp">MVP scope</a></li>
       </ol>
@@ -126,13 +127,25 @@
       </ul>
     </div>
 
+    <h2 class="section" id="watch">Watch loop &amp; animation</h2>
+    <div class="card">
+      <p>The featured idol is a stream to watch, not a static shop icon. Motion budget goes to her first.</p>
+      <ul>
+        <li><strong style="color:#fff">MVP (Tier 0):</strong> layered WebPs — body / eyes open / eyes shut / sparkle FX — with CSS breathe, blink, tiny sway, and hype squash.</li>
+        <li><strong style="color:#fff">Next:</strong> expression swaps + wardrobe flash on outfit buys; Glow breakthrough is a staged makeover, never an instant PNG swap.</li>
+        <li><strong style="color:#fff">Later:</strong> short seamless idle WebMs from locked stills; Live2D/Spine only if layers still feel thin.</li>
+        <li>Shop is a bottom sheet so she stays on screen. Rare AFK beats every ~30s. <code>prefers-reduced-motion</code> freezes the puppet safely.</li>
+      </ul>
+      <p class="note">Full ladder is in <a href="GAME_DESIGN.md">GAME_DESIGN.md §16</a>. Do not start with Live2D.</p>
+    </div>
+
     <h2 class="section" id="ai">AI production pipeline</h2>
     <div class="card">
       <p>Each idol is a JSON character bible (palette, hair, signature motif, Glow notes, taboos). Agents generate stage prompts from the bible, QC at thumbnail size, then drop WebPs into <code>assets/idols/{id}/</code>.</p>
       <ul>
         <li>AI drafts: bibles, stage art, outfits, bond scenes, event copy, balance sims.</li>
         <li>Human/agent gates: adult presentation, same-person continuity, economy constant changes.</li>
-        <li>Build order: systems + placeholders → art pipeline → roster firehose → prestige spectacle → static JSON liveops.</li>
+        <li>Build order: systems + placeholders → art pipeline → layered watch-loop → roster → prestige → optional WebM/Live2D.</li>
       </ul>
     </div>
 
@@ -144,10 +157,12 @@
         <li>Coins / Fans / Hearts, Presence upgrades, Glow 0–5 on starter.</li>
         <li>Merch unlock, offline claim, save/load.</li>
         <li>Gesture-safe mobile shell.</li>
+        <li>Alive stage puppet: breathe, blink, hype react, Glow makeover sequence.</li>
       </ul>
       <h3>Next</h3>
       <ul>
         <li>Fan Club, 2nd stream slot, World Tour prestige.</li>
+        <li>Expression kit, idle WebM loops, then optional Live2D for mains.</li>
         <li>Full roster, concerts, photocards, dated event JSON.</li>
       </ul>
       <p class="note">North star: leave for work with a rookie on stream; come home to a cuter idol and a fatter tip jar.</p>
