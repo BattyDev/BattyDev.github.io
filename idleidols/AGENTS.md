@@ -11,7 +11,7 @@ Canonical design: `GAME_DESIGN.md`. Read it before changing economy, glow stages
 ## Hard content rules
 
 - All idols are adult characters (**design age 20+**). Never school-as-setting, never childlike body coding.
-- Public site art/copy stays **glamorous / cute / uwu** — not explicit NSFW.
+- Public site art/copy: Mika stays cute/PG glam. Secondary idols may lean **R-rated** sexy idol fashion (midriff, stylish revealing stagewear). **Never X-rated** (no explicit nudity, genitals, or porn acts).
 - No real-person likenesses.
 - Player fantasy is **manager-producer**, not ownership-creep. Prefer “debut / coach / fans / comeback” language.
 

@@ -3,7 +3,9 @@
     "Mika practiced her peace sign in the mirror. It was devastating.",
     "A regular tipped 'for the star pin.' Priorities.",
     "Chat spammed uwu. You allowed it. Once.",
-    "She almost fell asleep on stream. Fans donated blankets (coins)."
+    "She almost fell asleep on stream. Fans donated blankets (coins).",
+    "Sera didn't smile for free. Chat paid anyway.",
+    "Someone tipped Sera 'for the smirk tax.' Accurate."
   ];
 
   function $(sel) {
@@ -50,7 +52,18 @@
       stage.setArt(tier);
     }
 
+    function checkUnlocks(announce) {
+      var newly = IdleState.applyUnlocks(state, idolsData);
+      if (announce && newly.length) {
+        newly.forEach(function (meta) {
+          ui.toast(meta.name + " joined the agency");
+        });
+      }
+      return newly;
+    }
+
     function render() {
+      checkUnlocks(false);
       ui.render(state, balance, idolsData);
     }
 
@@ -142,6 +155,7 @@
       refreshStage();
       stage.celebrateGlow();
       ui.toast("Glow " + next.stage + " — " + next.name);
+      checkUnlocks(true);
       render();
       persist();
       if (navigator.vibrate) navigator.vibrate([12, 40, 12]);
@@ -192,7 +206,7 @@
     fetch("data/balance.json?v=1").then(function (r) {
       return r.json();
     }),
-    fetch("data/idols.json?v=1").then(function (r) {
+    fetch("data/idols.json?v=2").then(function (r) {
       return r.json();
     })
   ])

@@ -64,11 +64,32 @@
     return s;
   }
 
+  function applyUnlocks(state, idolsData) {
+    var newly = [];
+    idolsData.idols.forEach(function (meta) {
+      var st = state.idols[meta.id];
+      if (!st || st.unlocked) return;
+      var rule = meta.unlock;
+      if (!rule) return;
+      var ok = false;
+      if (rule.type === "mikaGlowAtLeast") {
+        var mika = state.idols.mika_aoi;
+        ok = !!(mika && mika.glowStage >= rule.stage);
+      }
+      if (ok) {
+        st.unlocked = true;
+        newly.push(meta);
+      }
+    });
+    return newly;
+  }
+
   global.IdleState = {
     SAVE_KEY: SAVE_KEY,
     fresh: fresh,
     load: load,
     save: save,
-    reset: reset
+    reset: reset,
+    applyUnlocks: applyUnlocks
   };
 })(window);

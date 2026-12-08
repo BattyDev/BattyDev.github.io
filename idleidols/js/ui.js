@@ -82,12 +82,15 @@
       card.className = "roster-card" + (meta.id === state.featuredId ? " is-active" : "");
       card.disabled = !st.unlocked;
       card.dataset.idol = meta.id;
-      card.innerHTML =
-        "<strong>" +
-        meta.name +
-        "</strong><span>" +
-        (st.unlocked ? meta.archetype + " · Glow " + st.glowStage : "Locked") +
-        "</span>";
+      var sub;
+      if (st.unlocked) {
+        sub = meta.archetype + " · Glow " + st.glowStage + (meta.rating ? " · " + meta.rating : "");
+      } else if (meta.unlock && meta.unlock.type === "mikaGlowAtLeast") {
+        sub = "Locked — Glow Mika to " + meta.unlock.stage + "+";
+      } else {
+        sub = "Locked";
+      }
+      card.innerHTML = "<strong>" + meta.name + "</strong><span>" + sub + "</span>";
       this.els.roster.appendChild(card);
     }, this);
   };
