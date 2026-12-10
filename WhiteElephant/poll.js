@@ -1,12 +1,8 @@
-export const slots = [
-  ['2026-12-13', '13:00', '1:00 p.m.'],
-  ['2026-12-13', '18:00', '6:00 p.m.'],
-  ['2026-12-19', '14:00', '2:00 p.m.'],
-  ['2026-12-19', '18:00', '6:00 p.m.'],
-  ['2026-12-20', '13:00', '1:00 p.m.'],
-  ['2026-12-20', '18:00', '6:00 p.m.'],
-];
-export const dates = [...new Set(slots.map(([date]) => date))];
+export const dates = ['2026-12-13', '2026-12-19', '2026-12-20'];
+const startHours = Array.from({ length: 11 }, (_, index) => 10 + index);
+export const slots = dates.flatMap((date) => startHours.map((hour) => [
+  date, hour + ':00', (hour % 12 || 12) + (hour < 12 ? ' a.m.' : ' p.m.'),
+]));
 const legacyDates = Array.from({ length: 19 }, (_, i) => new Date(Date.UTC(2026, 11, 13 + i)).toISOString().slice(0, 10));
 export const legacyPeriods = {
   morning: 'Morning · 9 a.m.–noon',

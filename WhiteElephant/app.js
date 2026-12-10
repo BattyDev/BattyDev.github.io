@@ -1,4 +1,4 @@
-import { dates, slots, legacyPeriods, replies, exactAvailability, cleanResponse, topWindows } from './poll.js?v=3';
+import { dates, slots, legacyPeriods, replies, exactAvailability, cleanResponse, topWindows } from './poll.js?v=4';
 import { publishableKey, submissionUrl } from '../HolidaySurvey/config.js?v=2';
 
 const endpoint = new URL('white-elephant', submissionUrl);
@@ -15,13 +15,13 @@ try { cached = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch { /* 
 const state = { name: '', interest: '', availability: {}, note: '', ...cached.state };
 state.availability = exactAvailability(state.availability);
 let step = cached.step || 'interest';
-if (step === 'done' && cached.pollVersion !== 3 && state.interest !== 'no') step = 'times';
+if (step === 'done' && cached.pollVersion !== 4 && state.interest !== 'no') step = 'times';
 let token = cached.token || '';
 let busy = false;
 let organizerKey = '';
 
 function save() {
-  try { localStorage.setItem(storageKey, JSON.stringify({ state, step, token, pollVersion: 3 })); } catch { /* The form stays usable in memory. */ }
+  try { localStorage.setItem(storageKey, JSON.stringify({ state, step, token, pollVersion: 4 })); } catch { /* The form stays usable in memory. */ }
 }
 
 function showError(message = '') {
@@ -54,9 +54,9 @@ function timePage() {
     const choices = slots.filter(([day]) => day === date).map(([, time, label]) =>
       '<label><input type="checkbox" name="slot" data-date="' + date + '" value="' + time + '"' +
       (state.availability[date]?.includes(time) ? ' checked' : '') + '> ' + label + '</label>').join('');
-    return '<div class="time-picker"><fieldset class="periods"><legend>' + fullDate(date) + '</legend>' + choices + '</fieldset></div>';
+    return '<div class="time-picker"><fieldset class="periods"><legend>' + fullDate(date) + '</legend><div class="slot-grid">' + choices + '</div></fieldset></div>';
   }).join('');
-  return '<h1>Which times work?</h1><p class="intro">Check every start time you can make. All times are Mountain Time. If none work, you can leave them unchecked and send your response.</p>' +
+  return '<h1>Which times work?</h1><p class="intro">Check every start time you can make, from 10 a.m. through 8 p.m. Mountain Time. If none work, leave them unchecked and send your response.</p>' +
     groups + finishFields();
 }
 
