@@ -1,7 +1,13 @@
 :root{font:16px/1.45 system-ui,sans-serif;color:#3d142b;background:#ffe3ed;touch-action:manipulation}
 *{box-sizing:border-box}body{margin:0}main{width:min(100% - 1.5rem,41rem);margin:1rem auto 3rem}
 header,.panel{border:2px solid #3d142b;border-radius:1rem;box-shadow:3px 4px 0 #3d142b;overflow:hidden;background:#fffaf1}
-header{margin-bottom:1rem}header img{display:block;width:100%;height:auto;background:#f7c2db}.panel{padding:clamp(.8rem,4vw,1.5rem)}
+.masthead{position:relative;display:flex;align-items:stretch;min-height:clamp(8.5rem,28vw,12rem);margin-bottom:1rem;background:#244232;color:#fff8e8}
+.masthead-title{position:relative;z-index:1;width:52%;align-self:center;padding:clamp(.85rem,4vw,1.6rem)}
+.masthead-title p{font-size:clamp(.83rem,2.8vw,1rem);font-weight:700;color:#ffecd0}
+.masthead-title strong{display:block;margin-top:.2rem;font:700 clamp(1.55rem,5vw,2.7rem)/1.03 Georgia,serif;text-wrap:balance}
+.masthead img{position:absolute;inset:0 0 0 auto;width:48%;height:100%;object-fit:cover;object-position:right top}
+.photo-credit{margin-top:.9rem;font-size:.8rem;color:#594052}.photo-credit a{color:inherit}
+.panel{padding:clamp(.8rem,4vw,1.5rem)}
 h1,h2,h3,p{margin:0}h1{font:700 clamp(1.7rem,6vw,2.5rem)/1.08 Georgia,serif}
 .intro{margin:.5rem 0 1rem;color:#594052}.field{display:grid;gap:.25rem;font-weight:700;margin:.8rem 0}
 input,textarea,button,select{font:inherit}input[type=text],textarea,select{padding:.65rem .7rem;border:1px solid #977984;border-radius:.55rem;width:100%;min-width:0;background:white;color:inherit}
