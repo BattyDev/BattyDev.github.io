@@ -1,4 +1,4 @@
-import { dates, slots, legacyPeriods, replies, exactAvailability, cleanResponse, topWindows } from './poll.js?v=4';
+import { dates, slots, legacyPeriods, replies, exactAvailability, cleanResponse, topWindows } from './poll.js?v=5';
 import { publishableKey, submissionUrl } from '../HolidaySurvey/config.js?v=2';
 
 const endpoint = new URL('white-elephant', submissionUrl);
@@ -15,13 +15,13 @@ try { cached = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch { /* 
 const state = { name: '', interest: '', availability: {}, note: '', ...cached.state };
 state.availability = exactAvailability(state.availability);
 let step = cached.step || 'interest';
-if (step === 'done' && cached.pollVersion !== 4 && state.interest !== 'no') step = 'times';
+if (step === 'done' && cached.pollVersion !== 5 && state.interest !== 'no') step = 'times';
 let token = cached.token || '';
 let busy = false;
 let organizerKey = '';
 
 function save() {
-  try { localStorage.setItem(storageKey, JSON.stringify({ state, step, token, pollVersion: 4 })); } catch { /* The form stays usable in memory. */ }
+  try { localStorage.setItem(storageKey, JSON.stringify({ state, step, token, pollVersion: 5 })); } catch { /* The form stays usable in memory. */ }
 }
 
 function showError(message = '') {
@@ -61,7 +61,7 @@ function timePage() {
 }
 
 function finishFields() {
-  return '<label class="field">Anything Dave should know? <small>Optional</small><textarea name="note" maxlength="600" rows="3">' +
+  return '<label class="field">Comments <small>Optional</small><textarea name="note" maxlength="600" rows="3">' +
     escape(state.note) + '</textarea></label><div class="actions"><button type="button" data-action="back">Back</button>' +
     '<button class="primary" type="submit">Send response</button></div>';
 }
