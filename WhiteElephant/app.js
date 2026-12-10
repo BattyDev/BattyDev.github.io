@@ -1,4 +1,4 @@
-import { dates, periods, replies, cleanResponse, topWindows } from './poll.js?v=2';
+import { dates, slots, legacyPeriods, replies, exactAvailability, cleanResponse, topWindows } from './poll.js?v=3';
 import { publishableKey, submissionUrl } from '../HolidaySurvey/config.js?v=2';
 
 const endpoint = new URL('white-elephant', submissionUrl);
@@ -7,22 +7,21 @@ const error = document.querySelector('#error');
 const storageKey = 'reniker-white-elephant-2026';
 const escape = (input) => String(input).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
 const stamp = (date) => new Date(date + 'T12:00:00Z');
-const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const dateLabel = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'short', day: 'numeric', timeZone: 'UTC' });
 const fullDate = (date) => dateLabel.format(stamp(date));
 
 let cached = {};
 try { cached = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch { /* Private browsing still supports the poll. */ }
 const state = { name: '', interest: '', availability: {}, note: '', ...cached.state };
-state.availability = Object.fromEntries(Object.entries(state.availability).filter(([date]) => dates.includes(date)));
+state.availability = exactAvailability(state.availability);
 let step = cached.step || 'interest';
-let selectedDate = dates.includes(cached.selectedDate) ? cached.selectedDate : dates[0];
+if (step === 'done' && cached.pollVersion !== 3 && state.interest !== 'no') step = 'times';
 let token = cached.token || '';
 let busy = false;
 let organizerKey = '';
 
 function save() {
-  try { localStorage.setItem(storageKey, JSON.stringify({ state, step, selectedDate, token })); } catch { /* The form stays usable in memory. */ }
+  try { localStorage.setItem(storageKey, JSON.stringify({ state, step, token, pollVersion: 3 })); } catch { /* The form stays usable in memory. */ }
 }
 
 function showError(message = '') {
@@ -51,23 +50,14 @@ function interestPage() {
 }
 
 function timePage() {
-  const weekdays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-  const offset = stamp(dates[0]).getUTCDay();
-  const cells = dates.map((date) => {
-    const active = date === selectedDate;
-    const count = state.availability[date]?.length || 0;
-    return '<button type="button" class="day' + (count ? ' has-hours' : '') + '" data-date="' + date +
-      '" aria-pressed="' + active + '" aria-label="' + escape(fullDate(date) + ', ' + count + ' time blocks selected') + '"><small>' +
-      shortDate.format(stamp(date)).split(' ')[0] + '</small><strong>' + stamp(date).getUTCDate() + '</strong></button>';
+  const groups = dates.map((date) => {
+    const choices = slots.filter(([day]) => day === date).map(([, time, label]) =>
+      '<label><input type="checkbox" name="slot" data-date="' + date + '" value="' + time + '"' +
+      (state.availability[date]?.includes(time) ? ' checked' : '') + '> ' + label + '</label>').join('');
+    return '<div class="time-picker"><fieldset class="periods"><legend>' + fullDate(date) + '</legend>' + choices + '</fieldset></div>';
   }).join('');
-  const boxes = Object.entries(periods).map(([period, label]) => '<label><input type="checkbox" name="period" value="' + period + '"' +
-    (state.availability[selectedDate]?.includes(period) ? ' checked' : '') + '> ' + label + '</label>').join('');
-  const count = Object.values(state.availability).filter((blocks) => blocks.length).length;
-  return '<h1>When could you join?</h1><p class="intro">Choose any dates that work from Dec. 13–31, then pick time blocks in Mountain Time. Use the note for exact times or other dates.</p>' +
-    '<div class="calendar">' + weekdays.map((day) => '<span class="weekday">' + day + '</span>').join('') +
-    '<span aria-hidden="true"></span>'.repeat(offset) + cells + '</div>' +
-    '<div class="time-picker"><fieldset class="periods"><legend>' + fullDate(selectedDate) + '</legend>' + boxes + '</fieldset></div>' +
-    '<p class="helper" id="selected-count">' + count + ' ' + (count === 1 ? 'date' : 'dates') + ' selected</p>' + finishFields();
+  return '<h1>Which times work?</h1><p class="intro">Check every start time you can make. All times are Mountain Time. If none work, you can leave them unchecked and send your response.</p>' +
+    groups + finishFields();
 }
 
 function finishFields() {
@@ -88,14 +78,10 @@ function render() {
 
 screen.addEventListener('input', ({ target }) => {
   if (['name', 'interest', 'note'].includes(target.name)) state[target.name] = target.value;
-  if (target.name === 'period') {
-    const blocks = [...screen.querySelectorAll('input[name=period]:checked')].map((input) => input.value);
-    state.availability[selectedDate] = blocks;
-    const count = Object.values(state.availability).filter((items) => items.length).length;
-    const button = screen.querySelector('[aria-pressed=true][data-date]');
-    button.classList.toggle('has-hours', !!blocks.length);
-    button.setAttribute('aria-label', fullDate(selectedDate) + ', ' + blocks.length + ' time blocks selected');
-    screen.querySelector('#selected-count').textContent = count + ' ' + (count === 1 ? 'date' : 'dates') + ' selected';
+  if (target.name === 'slot') {
+    const date = target.dataset.date;
+    state.availability[date] = [...screen.querySelectorAll('input[name=slot][data-date="' + date + '"]:checked')]
+      .map((input) => input.value);
   }
   save();
 });
@@ -104,13 +90,11 @@ screen.addEventListener('click', ({ target }) => {
   const button = target.closest('button');
   if (!button) return;
   if (button.dataset.action === 'refresh') { void loadResults(); return; }
-  if (button.dataset.date) selectedDate = button.dataset.date;
-  else if (button.dataset.action === 'back' || button.dataset.action === 'edit') step = 'interest';
+  if (button.dataset.action === 'back' || button.dataset.action === 'edit') step = 'interest';
   else return;
   showError();
   save();
   render();
-  if (button.dataset.date) screen.querySelector('[data-date="' + selectedDate + '"]').focus({ preventScroll: true });
 });
 
 screen.addEventListener('submit', async (event) => {
@@ -156,16 +140,17 @@ async function loadResults() {
     const { responses } = await result.json();
     if (key !== organizerKey) return;
     const options = topWindows(responses);
-    const windows = options.map(({ date, period, yes, maybe }) => '<li class="result"><h3>' + fullDate(date) + '</h3><p>' +
-      periods[period] + ' MT</p>' + (yes.length ? '<p><b>In (' + yes.length + ')</b> ' + yes.map(escape).join(', ') + '</p>' : '') +
+    const windows = options.map(({ date, label, yes, maybe }) => '<li class="result"><h3>' + fullDate(date) + '</h3><p>' +
+      label + ' MT</p>' + (yes.length ? '<p><b>In (' + yes.length + ')</b> ' + yes.map(escape).join(', ') + '</p>' : '') +
       (maybe.length ? '<p><b>Maybe (' + maybe.length + ')</b> ' + maybe.map(escape).join(', ') + '</p>' : '') + '</li>').join('');
     const people = responses.map(({ name, interest, note, availability }) => '<li class="result"><h3>' + escape(name) + '</h3><p>' +
       replies[interest] + '</p>' + Object.entries(availability).map(([date, times]) =>
-      '<p class="helper">' + fullDate(date) + ' · ' + times.join(', ') + '</p>').join('') +
+      '<p class="helper">' + fullDate(date) + ' · ' + times.map((time) =>
+        escape(slots.find(([day, start]) => day === date && start === time)?.[2] || legacyPeriods[time] || time)).join(', ') + '</p>').join('') +
       (note ? '<p class="free-text">' + escape(note) + '</p>' : '') + '</li>').join('');
     screen.innerHTML = '<h1>White Elephant results</h1><p class="intro">' + responses.length + ' submitted ' +
       (responses.length === 1 ? 'response' : 'responses') + '</p><button type="button" data-action="refresh">Refresh results</button>' +
-      '<h2 class="field">Best windows</h2>' + (windows ? '<ul class="results-list">' + windows + '</ul>' : '<p>No times voted on yet.</p>') +
+      '<h2 class="field">Best start times</h2>' + (windows ? '<ul class="results-list">' + windows + '</ul>' : '<p>No exact start times voted on yet.</p>') +
       '<h2 class="field">Individual responses</h2><ul class="results-list">' + people + '</ul>';
   } catch (problem) {
     if (key !== organizerKey) return;

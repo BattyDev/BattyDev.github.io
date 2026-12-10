@@ -11,10 +11,7 @@ input[type=radio],input[type=checkbox]{accent-color:#306146;width:1.1rem;height:
 button{border:1px solid #3d142b;border-radius:.6rem;padding:.55rem .85rem;min-height:2.75rem;color:inherit;font-weight:700;background:#fff2f8;cursor:pointer}
 .primary{background:#27523d;color:white;border-color:#27523d}.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
 .primary:disabled{opacity:.6;cursor:wait}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #aa6200;outline-offset:2px}
-.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.2rem}
-.weekday{text-align:center;font-size:.72rem;font-weight:700}.day{display:grid;place-items:center;min-height:3rem;padding:.25rem .05rem;line-height:1.15}
-.day small{font-size:.63rem}.day[aria-pressed=true]{background:#27523d;color:white}
-.day.has-hours:not([aria-pressed=true]){background:#d3ead8}.time-picker,.result{border:1px solid #d7b6c3;background:white;border-radius:.65rem;padding:.7rem .8rem;margin-top:.8rem;overflow-wrap:anywhere}
+.time-picker,.result{border:1px solid #d7b6c3;background:white;border-radius:.65rem;padding:.7rem .8rem;margin-top:.8rem;overflow-wrap:anywhere}
 .periods{margin:.4rem 0 0}.helper{color:#594052;font-size:.9rem;margin-top:.4rem}
 #error{background:#fff4f0;color:#832c20;padding:.6rem;margin-top:.8rem;border-radius:.6rem}
 [hidden]{display:none!important}.results-list{margin:.65rem 0 0;padding:0;list-style:none}.results-list p+p{margin-top:.3rem}
