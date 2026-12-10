@@ -1,7 +1,8 @@
 export const dates = ['2026-12-12', '2026-12-13', '2026-12-19', '2026-12-20'];
 const startHours = Array.from({ length: 11 }, (_, index) => 10 + index);
+// Eastern time defines the offered hours. Keep the stored Mountain IDs so older votes retain their meaning.
 export const slots = dates.flatMap((date) => startHours.map((hour) => [
-  date, hour + ':00', (hour % 12 || 12) + (hour < 12 ? ' a.m.' : ' p.m.'),
+  date, String(hour - 2).padStart(2, '0') + ':00', (hour % 12 || 12) + (hour < 12 ? ' a.m.' : ' p.m.'),
 ]));
 const legacyDates = Array.from({ length: 19 }, (_, i) => new Date(Date.UTC(2026, 11, 13 + i)).toISOString().slice(0, 10));
 export const legacyPeriods = {
