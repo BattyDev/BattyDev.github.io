@@ -1,4 +1,4 @@
-export const dates = ['2026-12-13', '2026-12-19', '2026-12-20'];
+export const dates = ['2026-12-12', '2026-12-13', '2026-12-19', '2026-12-20'];
 const startHours = Array.from({ length: 11 }, (_, index) => 10 + index);
 export const slots = dates.flatMap((date) => startHours.map((hour) => [
   date, hour + ':00', (hour % 12 || 12) + (hour < 12 ? ' a.m.' : ' p.m.'),
