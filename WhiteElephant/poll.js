@@ -1,4 +1,4 @@
-export const dates = Array.from({ length: 14 }, (_, i) => new Date(Date.UTC(2026, 11, 19 + i)).toISOString().slice(0, 10));
+export const dates = Array.from({ length: 19 }, (_, i) => new Date(Date.UTC(2026, 11, 13 + i)).toISOString().slice(0, 10));
 export const periods = {
   morning: 'Morning · 9 a.m.–noon',
   afternoon: 'Afternoon · noon–5 p.m.',

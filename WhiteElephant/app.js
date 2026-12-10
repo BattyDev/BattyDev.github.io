@@ -1,4 +1,4 @@
-import { dates, periods, replies, cleanResponse, topWindows } from './poll.js';
+import { dates, periods, replies, cleanResponse, topWindows } from './poll.js?v=2';
 import { publishableKey, submissionUrl } from '../HolidaySurvey/config.js?v=2';
 
 const endpoint = new URL('white-elephant', submissionUrl);
@@ -14,8 +14,9 @@ const fullDate = (date) => dateLabel.format(stamp(date));
 let cached = {};
 try { cached = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch { /* Private browsing still supports the poll. */ }
 const state = { name: '', interest: '', availability: {}, note: '', ...cached.state };
+state.availability = Object.fromEntries(Object.entries(state.availability).filter(([date]) => dates.includes(date)));
 let step = cached.step || 'interest';
-let selectedDate = cached.selectedDate || dates[0];
+let selectedDate = dates.includes(cached.selectedDate) ? cached.selectedDate : dates[0];
 let token = cached.token || '';
 let busy = false;
 let organizerKey = '';
@@ -62,7 +63,7 @@ function timePage() {
   const boxes = Object.entries(periods).map(([period, label]) => '<label><input type="checkbox" name="period" value="' + period + '"' +
     (state.availability[selectedDate]?.includes(period) ? ' checked' : '') + '> ' + label + '</label>').join('');
   const count = Object.values(state.availability).filter((blocks) => blocks.length).length;
-  return '<h1>When could you join?</h1><p class="intro">Tap each date that could work and pick its time blocks. All times are Mountain Time. Use the note for exact times or other dates.</p>' +
+  return '<h1>When could you join?</h1><p class="intro">Choose any dates that work from Dec. 13–31, then pick time blocks in Mountain Time. Use the note for exact times or other dates.</p>' +
     '<div class="calendar">' + weekdays.map((day) => '<span class="weekday">' + day + '</span>').join('') +
     '<span aria-hidden="true"></span>'.repeat(offset) + cells + '</div>' +
     '<div class="time-picker"><fieldset class="periods"><legend>' + fullDate(selectedDate) + '</legend>' + boxes + '</fieldset></div>' +
